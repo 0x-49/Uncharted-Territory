@@ -63,7 +63,7 @@ export default function Navigation() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+              href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-ut-amber text-ut-bg font-bold text-sm rounded-lg hover:bg-ut-ambers hover:shadow-[0_0_25px_rgba(245,158,11,0.4)] transition-all duration-300"
@@ -113,7 +113,7 @@ export default function Navigation() {
             )
           )}
           <a
-            href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             className="block mx-4 mt-3 px-4 py-3 bg-ut-amber text-ut-bg font-semibold text-sm rounded-lg text-center"

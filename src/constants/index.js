@@ -1,11 +1,11 @@
-export const AFFILIATE_LINK = 'https://whop.com/uncharted/uncharted?a=digitalartlab'
+export const AFFILIATE_LINK = 'https://whop.com/uncharted-territory/uncharted?a=digitalartlab'
 
 // Legacy aliases — always use AFFILIATE_LINK for new code.
 export const WHOP_URL = AFFILIATE_LINK
 export const WHOP_CHECKOUT_URL = AFFILIATE_LINK
 
 // All numeric claims below are reconciled against the live Whop product page.
-// Last verified: 2026-04-29 against https://whop.com/uncharted?a=digitalartlab
+// Last verified: 2026-04-29 against https://whop.com/uncharted-territory/uncharted?a=digitalartlab
 export const VERIFIED_AT = '2026-04-29'
 
 export const COMMUNITY_STATS = {

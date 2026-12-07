@@ -26,7 +26,7 @@ export default function FinalCTA() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             onClick={trackAffiliate('final_cta')}
@@ -41,7 +41,7 @@ export default function FinalCTA() {
             </span>
           </a>
           <a
-            href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-5 rounded-xl font-medium border-2 border-white/20 text-white/70 hover:text-white hover:border-ut-amber/50 hover:bg-ut-amber/5 transition-all text-lg"

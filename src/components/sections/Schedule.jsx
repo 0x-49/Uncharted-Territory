@@ -148,7 +148,7 @@ export default function Schedule() {
             </div>
 
             <a
-              href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+              href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
               target="_blank"
               rel="noopener noreferrer"
               className="block bg-gradient-to-r from-ut-amber to-ut-amberd rounded-xl p-5 hover:shadow-[0_0_30px_rgba(245,158,11,0.3)] transition-all group"
