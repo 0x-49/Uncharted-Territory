@@ -193,7 +193,7 @@ export default function BlogPostPage({ params }) {
       url: "https://joinunchartedterritory.com",
     },
     publisher: { "@type": "Organization", name: "Software Automated Ltd" },
-    about: { "@type": "Organization", name: "Uncharted Territory", sameAs: ["https://whop.com/uncharted/?a=digitalartlab"] },
+    about: { "@type": "Organization", name: "Uncharted Territory", sameAs: ["https://whop.com/uncharted-territory/uncharted?a=digitalartlab"] },
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `https://joinunchartedterritory.com/blog/${post.slug}`,

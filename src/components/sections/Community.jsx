@@ -90,7 +90,7 @@ export default function Community() {
         </div>
 
         <a
-          href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+          href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-8 py-4 bg-ut-amber text-black font-bold rounded-xl hover:bg-ut-ambers hover:shadow-[0_0_40px_rgba(245,158,11,0.4)] transition-all duration-300 group"

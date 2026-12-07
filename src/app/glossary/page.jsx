@@ -774,7 +774,7 @@ export default function GlossaryPage() {
           </div>
 
           <a
-            href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             style={{
