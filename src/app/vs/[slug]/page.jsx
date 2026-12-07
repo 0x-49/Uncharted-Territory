@@ -22,13 +22,13 @@ export function generateMetadata({ params }) {
       url,
       title: cmp.metaTitle,
       description: cmp.metaDescription,
-      images: ['https://joinunchartedterritory.com/og-image.png'],
+      images: ['https://joinunchartedterritory.com/icon.avif'],
     },
     twitter: {
       card: 'summary_large_image',
       title: cmp.metaTitle,
       description: cmp.metaDescription,
-      images: ['https://joinunchartedterritory.com/og-image.png'],
+      images: ['https://joinunchartedterritory.com/icon.avif'],
     },
   }
 }

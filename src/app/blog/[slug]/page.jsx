@@ -24,9 +24,9 @@ export function generateMetadata({ params }) {
       publishedTime: post.date,
       images: [
         {
-          url: "https://joinunchartedterritory.com/og-image.png",
-          width: 1200,
-          height: 630,
+          url: "https://joinunchartedterritory.com/icon.avif",
+          width: 256,
+          height: 256,
           alt: post.title,
         },
       ],

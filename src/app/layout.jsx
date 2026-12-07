@@ -62,9 +62,9 @@ export const metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://joinunchartedterritory.com/og-image.png',
-        width: 1200,
-        height: 630,
+        url: 'https://joinunchartedterritory.com/icon.avif',
+        width: 256,
+        height: 256,
         alt: 'Uncharted Territory, Trading Community with daily pre-market Zoom, live alerts, and expert workshops. 5.0★ on Whop.',
       },
     ],
@@ -73,7 +73,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Uncharted Territory | Trading Community',
     description: 'Daily pre-market Zoom, live trade alerts from 6 experts, nightly workshops. members in its active community. 5.0★ on Whop.',
-    images: ['https://joinunchartedterritory.com/og-image.png'],
+    images: ['https://joinunchartedterritory.com/icon.avif'],
   },
   robots: {
     index: true,
