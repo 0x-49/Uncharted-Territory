@@ -112,7 +112,7 @@ export default function RootLayout({ children }) {
           '@id': 'https://joinunchartedterritory.com/#subject',
           name: 'Uncharted Territory',
           description: 'Trading community run by Bracco and TSDR, sold on Whop. Subject of this independent review.',
-          sameAs: ['https://whop.com/uncharted/', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
+          sameAs: ['https://whop.com/uncharted/?a=digitalartlab', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
         },
       ],
     },
