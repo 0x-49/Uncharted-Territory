@@ -12,7 +12,12 @@ html {
   scroll-behavior: smooth;
 }
 
+html {
+  scroll-padding-bottom: calc(var(--dock-h, 64px) + 16px);
+}
+
 body {
+  padding-bottom: var(--dock-h, 64px);
   background: #0a0b0e;
   color: #c4c8d8;
   font-family: 'DM Sans', sans-serif;

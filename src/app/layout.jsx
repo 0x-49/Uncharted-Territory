@@ -1,5 +1,6 @@
 import './globals.css'
 import Script from 'next/script'
+import BottomDock from '@/components/layout/BottomDock'
 import { Bebas_Neue, DM_Sans, Fira_Code } from 'next/font/google'
 
 // Paste your Google Analytics 4 Measurement ID here (format: G-XXXXXXXXXX)
@@ -30,7 +31,7 @@ const firaCode = Fira_Code({
 
 export const metadata = {
   title: 'Uncharted Territory | Trading Community Review 2026',
-  description: 'Join traders with daily pre-market Zoom, live alerts from 6 expert traders & nightly workshops. 5.0★ rated on Whop. 7-day guarantee. $79.99/28 days.',
+  description: 'Join traders with daily pre-market Zoom, live alerts from 6 expert traders & nightly workshops. 5.0★ rated on Whop. 7-day guarantee. $89.99/28 days.',
   keywords: [
     'Uncharted Territory trading',
     'trading discord community',
@@ -49,7 +50,6 @@ export const metadata = {
   metadataBase: new URL('https://joinunchartedterritory.com'),
   authors: [{ name: 'Max Yao', url: 'https://joinunchartedterritory.com' }],
   creator: 'Max Yao',
-  publisher: 'Software Automated Ltd',
   alternates: {
     canonical: './',
   },
@@ -93,7 +93,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   const schemas = [
     {
-      // Independent affiliate guide run by Software Automated Ltd. Uncharted Territory and its founders are the subject
+      // Independent affiliate guide (publisher identity lives on /terms and /privacy only). Uncharted Territory and its founders are the subject
       // (about), never this site's publisher/founder, and no ratings are claimed (Whop: don't represent yourself as the Seller).
       '@context': 'https://schema.org',
       '@graph': [
@@ -106,7 +106,7 @@ export default function RootLayout({ children }) {
           publisher: { '@id': 'https://joinunchartedterritory.com/#publisher' },
           about: { '@id': 'https://joinunchartedterritory.com/#subject' },
         },
-        { '@type': 'Organization', '@id': 'https://joinunchartedterritory.com/#publisher', name: 'Software Automated Ltd', url: 'https://joinunchartedterritory.com/' },
+        { '@type': 'Organization', '@id': 'https://joinunchartedterritory.com/#publisher', name: 'JoinUnchartedTerritory (independent guide)', url: 'https://joinunchartedterritory.com/' },
         {
           '@type': 'Organization',
           '@id': 'https://joinunchartedterritory.com/#subject',
@@ -133,7 +133,7 @@ export default function RootLayout({ children }) {
         {
           '@type': 'Question',
           name: 'How much does Uncharted Territory cost?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $79.99 per 28 days with a 7-day money-back guarantee and no long-term contract.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $89.99 per 28 days with a 7-day money-back guarantee and no long-term contract.' },
         },
         {
           '@type': 'Question',
@@ -143,7 +143,7 @@ export default function RootLayout({ children }) {
         {
           '@type': 'Question',
           name: 'How does Uncharted Territory compare to Warrior Trading?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory at $79.99/28 days offers 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory at $89.99/28 days offers 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
         },
         {
           '@type': 'Question',
@@ -177,11 +177,8 @@ export default function RootLayout({ children }) {
         ))}
       </head>
       <body>
-        <div style={{ position: 'relative', zIndex: 60, background: '#111318', borderBottom: '1px solid rgba(245,158,11,0.2)', padding: '8px 16px', textAlign: 'center', fontSize: '12px', color: 'rgba(255,255,255,0.75)' }}>
-          Independent guide, not run by or affiliated with Uncharted Territory. Links to Whop are affiliate links: we may earn a commission at no extra cost to you.{' '}
-          <a href="/#disclosure" style={{ color: '#f59e0b', textDecoration: 'underline' }}>How this works</a>
-        </div>
         {children}
+        <BottomDock />
         {GA_ID && GA_ID !== 'G-XXXXXXXXXX' && (
           <>
             <Script
