@@ -25,9 +25,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: 'https://joinunchartedterritory.com',
-      lastModified: new Date('2026-04-26'),
+      lastModified: new Date('2026-12-08'),
       changeFrequency: 'weekly',
       priority: 1,
+    },
+    {
+      url: 'https://joinunchartedterritory.com/reviews',
+      lastModified: new Date('2026-12-08'),
+      changeFrequency: 'weekly',
+      priority: 0.9,
     },
     {
       url: 'https://joinunchartedterritory.com/blog',

@@ -11,14 +11,62 @@ import Schedule from '@/components/sections/Schedule'
 import Testimonials from '@/components/sections/Testimonials'
 import TrustBadges from '@/components/sections/TrustBadges'
 import Pricing from '@/components/sections/Pricing'
-import FAQ from '@/components/sections/FAQ'
+import FAQ, { faqs } from '@/components/sections/FAQ'
+import ScrollTrail from '@/components/motion/ScrollTrail'
+import { PLANS, RATING } from '@/data/whop-facts'
+import { AFFILIATE_LINK } from '@/constants'
 import Community from '@/components/sections/Community'
 import FinalCTA from '@/components/sections/FinalCTA'
 import InlineCTA from '@/components/sections/InlineCTA'
 
+const URL = 'https://joinunchartedterritory.com/'
+
+// Homepage schema: WebPage + BreadcrumbList + FAQPage (mirrors the visible FAQ) + Product
+// with one Offer per Whop plan. Deliberately NO AggregateRating or Review: the 4.93 score
+// is collected by Whop, not by this site.
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${URL}#webpage`,
+      url: URL,
+      name: 'Uncharted Territory Trading Community: An Independent Review',
+      isPartOf: { '@id': `${URL}#website` },
+      about: { '@id': `${URL}#subject` },
+      dateModified: '2026-12-08',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: URL }],
+    },
+    {
+      '@type': 'Product',
+      '@id': `${URL}#product`,
+      name: 'Uncharted Territory: Live Trading Room',
+      description: 'Live trading room on Whop: a 9 AM ET Zoom every market morning, live options flow and news, trade ideas and alerts, Sunday Scans and recorded workshops.',
+      brand: { '@id': `${URL}#subject` },
+      offers: PLANS.map((p) => ({
+        '@type': 'Offer',
+        name: p.name,
+        price: p.price.toFixed(2),
+        priceCurrency: 'USD',
+        url: AFFILIATE_LINK,
+        availability: 'https://schema.org/InStock',
+      })),
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })),
+    },
+  ],
+}
+
 export default function Home() {
   return (
     <ErrorBoundary>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} />
+      <ScrollTrail />
       <Navigation />
       <main>
         <Hero />
@@ -29,7 +77,7 @@ export default function Home() {
           variant="subtle"
           eyebrow="If any of this hits home"
           title="See what daily live trading actually looks like."
-          subtitle="7-day money-back guarantee · no card needed for the trial"
+          subtitle="Recorded sessions, live options flow and a free 1-on-1 onboarding call"
           ctaText="See the Platform →"
         />
         <Features />
@@ -39,8 +87,8 @@ export default function Home() {
         <InlineCTA
           variant="amber"
           eyebrow="Trade alongside the team"
-          title="Get the daily 7:30 AM Zoom in your calendar."
-          subtitle="$89.99 / 28 days · cancel anytime via Whop"
+          title="Get the 9 AM ET Zoom in your calendar."
+          subtitle="$89.99 every 28 days or $899 a year · cancel anytime via Whop"
           ctaText="Join Uncharted Territory →"
         />
         <Schedule />
@@ -48,10 +96,10 @@ export default function Home() {
         {/* Mid-funnel CTA #3 — peak social-proof moment, strike while iron is hot. */}
         <InlineCTA
           variant="subtle"
-          eyebrow="Verified by 162 reviews"
-          title="Same room. Same Zoom. Try it for 7 days."
-          subtitle="Full refund inside the first week — no questions asked"
-          ctaText="Start the 7-Day Trial →"
+          eyebrow="162 written reviews on Whop"
+          title="Same room. Same Zoom. Every market morning."
+          subtitle="No free trial and no refunds, so read the reviews first"
+          ctaText="See the plans on Whop →"
         />
         <TrustBadges />
         <Pricing />

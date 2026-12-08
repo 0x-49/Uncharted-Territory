@@ -21,14 +21,14 @@ export default function FinalCTA() {
         </h2>
 
         <p className="text-base text-white/50 max-w-lg mx-auto mb-10">
-          Join traders mastering the markets. Your journey to consistent profits starts here.
+          Watch experienced traders plan the day and trade the open, live, every market morning. Education only, not financial advice.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
             href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener noreferrer sponsored"
             onClick={trackAffiliate('final_cta')}
             className="group relative px-10 py-5 bg-ut-amber text-black font-bold rounded-xl overflow-hidden transition-all duration-300 hover:scale-105 hover:shadow-[0_0_60px_rgba(245,158,11,0.5)]"
           >
@@ -73,7 +73,7 @@ export default function FinalCTA() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            7-day money-back guarantee
+            $899 a year option
           </span>
         </div>
       </div>

@@ -1,43 +1,37 @@
-const faqs = [
+// Answers use only what the Whop listing states (checked 8 Dec 2026) or clearly labelled opinion.
+// Exported so the homepage FAQPage schema mirrors the visible questions exactly.
+export const faqs = [
   {
     question: 'What is included in the Uncharted Territory membership?',
-    answer: 'Your membership includes daily pre-market Zoom sessions (7:30 AM ET, Monday–Friday led by Bracco), real-time trade alerts from 6 expert traders with full reasoning, nightly educational workshops (50+ per month), Sunday weekly market scan (free always), 1 month of Deepvue AI platform access, and the active community Discord with members of our active community.',
+    answer: 'Per the Whop listing: a live Zoom at 9 AM ET every market morning where co-founders Patrick (TSDR) and Bracco lay out the game plan and trade the open on screen share; every session recorded with a same-day recap; live options flow and news all day; trade ideas and alerts from Manrav and Jersace in their own channels; swing ideas and workshops from Elite Swing Traders; Sunday Scans; years of recorded workshops; and a free 1-on-1 onboarding call.',
+  },
+  {
+    question: 'How much does Uncharted Territory cost?',
+    answer: 'Two plans on Whop: $89.99 every 28 days (4 weeks, not a calendar month) or $899 a year. Thirteen 28-day renewals come to $1,169.87, so the annual plan is $270.87 cheaper over a year by our arithmetic. Prices checked on 8 December 2026.',
+  },
+  {
+    question: 'Is there a free trial or a refund?',
+    answer: 'No. The Whop listing says there is no free trial and no refunds. You can cancel anytime in your Whop account before the next charge and keep access until the paid period ends. That is why we republish every written review on this site: read them before you pay.',
   },
   {
     question: 'Is Uncharted Territory legit?',
-    answer: 'Uncharted Territory has been operating since 2022 with an active member base and a 5.0-star rating from 162 verified reviews on Whop. The founders, Bracco and TSDR, are active traders who trade alongside members daily, not just instructors. You can read every review directly on Whop before buying.',
+    answer: 'It is a real, paid community sold through Whop, with 200 ratings averaging 4.93 out of 5 (194 five-star, 3 four-star, 3 one-star) as of 8 December 2026. We republish all 162 written reviews verbatim, including the critical ones, so you can judge for yourself.',
   },
   {
-    question: 'Is there a free trial?',
-    answer: 'There is no free trial, but there is a 7-day money-back guarantee. If you join and are not satisfied within your first week, you receive a full refund with no questions asked. This gives you a complete trading week to evaluate the community at zero risk.',
+    question: 'What time is the live session, and what if I cannot watch?',
+    answer: 'The Zoom starts at 9 AM ET, half an hour before the 9:30 open, every market day. Every session is recorded, with a recap the same day.',
   },
   {
-    question: 'Can I cancel anytime?',
-    answer: 'Yes. No contracts, no cancellation fees. Cancel directly from your Whop account in under 60 seconds. You retain access until the end of your paid 28-day period.',
-  },
-  {
-    question: 'How does Uncharted Territory compare to Warrior Trading or Investors Underground?',
-    answer: 'Warrior Trading costs $199+/month and focuses primarily on momentum day trading. Investors Underground costs $297+/month. Uncharted Territory at $89.99/28 days offers 6 traders across multiple styles (day, swing, options), plus Deepvue AI included free, a $150/month value. It is the most comprehensive package at its price point.',
+    question: 'Who are the traders?',
+    answer: 'Patrick (TSDR) and Bracco run the morning Zoom. Elite Swing Traders posts swing ideas and runs the educational workshops. Alex Jones and a team of three contributors run the options flow feed. Manrav and Jersace post ideas and alerts, each in their own channel.',
   },
   {
     question: 'Do I need experience to join?',
-    answer: "No. Members range from first-week beginners to traders with years of experience. The daily Zoom sessions, trade reasoning, and nightly workshops are designed to be educational, not just signal drops. One member wrote: 'I learned more in two weeks than in two months on my own.'",
+    answer: "The listing says new traders are welcome: you watch experienced traders plan the day and manage trades, start with one or two traders whose style fits you, and get a free 1-on-1 call to get set up. One member, Travis J, wrote on Whop: 'What it’s not is an alert service. If that’s what you’re looking for, don’t bother.'",
   },
   {
-    question: 'What trading styles are covered?',
-    answer: 'Six traders, six styles: Bracco (day trading, market internals), TSDR (swing trading, multi-day positions), AlexJonesIA (options flow), Manrav (technical analysis), 1ChartMaster (levels and structure), and Jersace (active day trading). Whatever your preferred approach, there is an expert for it.',
-  },
-  {
-    question: 'What is Deepvue AI and is it actually useful?',
-    answer: 'Deepvue is an institutional-grade market research platform with real-time scanning, fundamental ratings, and an AI research assistant that answers questions like "show me tech stocks with EPS growth above 40% near their 52-week highs." It updates earnings data within 3 minutes of public release. Standalone, Deepvue costs $150/month. Your membership includes 1 month free.',
-  },
-  {
-    question: 'What exactly happens when I join?',
-    answer: 'Immediately after payment on Whop, you receive Discord access. From day one: Monday to Friday at 7:30 AM ET you join the live pre-market Zoom with Bracco. Throughout the trading day, 6 traders post live alerts and commentary in Discord. After market close, nightly workshops cover strategy, setups, and review. Every Sunday, Bracco publishes the free weekly market scan.',
-  },
-  {
-    question: 'What is the Sunday Weekly Scan?',
-    answer: "Every Sunday, Bracco publishes a full market breakdown covering sector rotation, top watchlist for the coming week, key levels, and macro context. This is available free, even if your membership is paused. It's how you walk into Monday with a plan instead of reacting to the market.",
+    question: 'Can I cancel anytime?',
+    answer: 'Yes. Cancel in your Whop account before your next charge and you will not be charged again. You keep access until the end of the period you paid for.',
   },
 ]
 

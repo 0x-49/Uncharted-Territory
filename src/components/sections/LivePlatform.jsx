@@ -119,7 +119,7 @@ export default function LivePlatform() {
                 </div>
                 <div>
                   <div className="font-display text-white text-lg">Daily Pre-Market Zoom</div>
-                  <div className="font-mono text-xs text-white/55">Starts 7:30 AM ET, Mon-Fri</div>
+                  <div className="font-mono text-xs text-white/55">Starts 9:00 AM ET, market days</div>
                 </div>
               </div>
               <p className="text-white/60 text-sm leading-relaxed">

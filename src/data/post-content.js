@@ -3,14 +3,14 @@ export const postContent = {
   'uncharted-territory-review': `
     <div class="quick-verdict">
       <h2>Quick Verdict</h2>
-      <p><strong>Uncharted Territory is one of the best-value active trading communities available in 2026.</strong> At $89.99 per 28 days, you get six expert traders across day, swing, and options styles, a daily 7:30 AM pre-market Zoom, 50+ monthly workshops, and a free month of Deepvue AI (a $150 standalone value). Rated 5.0 out of 5 from 162 verified reviews on Whop, with an active member base. If you want structured education delivered live by traders who actually trade, this is worth your serious consideration.</p>
-      <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, $89.99/28 days, 7-day money-back guarantee &rarr;</strong></a></p>
+      <p><strong>Uncharted Territory is one of the best-value active trading communities available in 2026.</strong> At $89.99 per 28 days, you get six expert traders across day, swing, and options styles, a daily 9 AM ET Zoom, 50+ monthly workshops, and a free month of Deepvue AI (a $150 standalone value). Rated 4.93 out of 5 from 200 ratings on Whop, with an active member base. If you want structured education delivered live by traders who actually trade, this is worth your serious consideration.</p>
+      <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, $89.99 every 28 days or $899 a year &rarr;</strong></a></p>
     </div>
 
     <h2>What Is Uncharted Territory?</h2>
     <p>Uncharted Territory (UCT) is a premium trading community that has been operating since 2022. It is hosted on Whop and primarily runs through Discord, with live Zoom sessions as the centerpiece of the daily experience. The community spans day traders, swing traders, and options traders, serving members at every level from curious beginners to seasoned professionals looking for a high-quality peer environment.</p>
     <p>Unlike many trading rooms that are essentially paid signal services, Uncharted Territory is structured around <em>education</em>. The founders and six resident traders share their reasoning, walk through chart setups live, and explain the thesis behind every trade. The goal is to make members better traders, not dependent followers.</p>
-    <p>With members of our active community and a near-perfect rating of 5.0/5 from over 162 reviews on Whop, UCT has built a reputation that is unusual in an industry crowded with hype and underperforming promises.</p>
+    <p>With members of our active community and a rating of 4.93/5 from 200 ratings on Whop, UCT has built a reputation that is unusual in an industry crowded with hype and underperforming promises.</p>
 
     <h2>Who Are the Founders?</h2>
     <h3>Bracco (@Braczyy), Co-Founder, Day Trader</h3>
@@ -24,8 +24,8 @@ export const postContent = {
 
     <h2>What You Get: Feature-by-Feature Breakdown</h2>
 
-    <h3>1. Daily Pre-Market Zoom (7:30 AM ET, Monday–Friday)</h3>
-    <p>This is the heart of UCT. Every trading day, Bracco and other team members go live on Zoom at 7:30 AM Eastern. The session covers the overnight macro, what futures are doing, earnings reactions, sector momentum, and a detailed watchlist with specific price levels. Members can ask questions live. Sessions typically run into the market open and often continue into the trading day with live commentary.</p>
+    <h3>1. Daily Live Zoom (9 AM ET, every market day)</h3>
+    <p>This is the heart of UCT. Every trading day, Bracco and other team members go live on Zoom at 9 AM Eastern, half an hour before the open. The session covers the overnight macro, what futures are doing, earnings reactions, sector momentum, and a detailed watchlist with specific price levels. Members can ask questions live. Sessions typically run into the market open and often continue into the trading day with live commentary.</p>
     <p>For serious traders, this single feature alone is worth the membership. Having a structured, professional pre-market briefing five days a week compresses years of trial-and-error self-study into a daily habit that pays dividends over time.</p>
 
     <h3>2. Nightly Workshops (50+ per month)</h3>
@@ -61,7 +61,7 @@ export const postContent = {
     <blockquote>
       <p>"I learned more in two weeks than in two months on my own!"</p>
     </blockquote>
-    <p>These are verified reviews on Whop, not curated testimonials. The overall rating of 5.0 from 162 reviews is genuinely exceptional, for context, most software products would kill for a score that high.</p>
+    <p>These are verified reviews on Whop, not curated testimonials. The overall rating of 4.93 from 200 ratings is genuinely strong, for context, most software products would kill for a score that high.</p>
 
     <h2>Pricing and Value Stack</h2>
     <table class="comparison-table">
@@ -98,7 +98,7 @@ export const postContent = {
         </tr>
       </tbody>
     </table>
-    <p>The 7-day money-back guarantee means there is genuinely zero risk to trying it. Cancel anytime with no contract.</p>
+    <p>There is no free trial and no refund, so read the member reviews before you pay. Cancel anytime with no contract.</p>
 
     <h2>Pros and Cons</h2>
     <h3>Pros</h3>
@@ -107,14 +107,14 @@ export const postContent = {
       <li>Six traders covering multiple styles (day, swing, options)</li>
       <li>Daily live Zoom creates real accountability and structure</li>
       <li>50+ workshops per month is industry-leading content volume</li>
-      <li>5.0/5 rating from 162 verified reviews, not inflated</li>
+      <li>4.93/5 rating from 200 Whop ratings, not inflated</li>
       <li>Founders trade live alongside members every day</li>
-      <li>7-day money-back guarantee, no long-term contract</li>
+      <li>No long-term contract: cancel anytime in Whop (no free trial, no refunds)</li>
       <li>Strong community culture, professional and supportive</li>
     </ul>
     <h3>Cons</h3>
     <ul>
-      <li>7:30 AM ET Zoom requires early mornings for non-East Coast members</li>
+      <li>The 9 AM ET Zoom means early mornings for members on the US West Coast and in Asia-Pacific</li>
       <li>No structured beginner curriculum (learning is experiential, not course-based)</li>
       <li>Volume of content (50+ sessions/month) can feel overwhelming for part-time traders</li>
       <li>Discord-based community means you need to engage to get full value</li>
@@ -128,7 +128,7 @@ export const postContent = {
           <th>Price</th>
           <th>Styles</th>
           <th>Live Sessions</th>
-          <th>Guarantee</th>
+          <th>Trial / refunds</th>
           <th>Rating</th>
         </tr>
       </thead>
@@ -138,8 +138,8 @@ export const postContent = {
           <td>$89.99/28 days</td>
           <td>Day, Swing, Options</td>
           <td>50+/month</td>
-          <td>7-day money back</td>
-          <td>5.0/5 (162 reviews)</td>
+          <td>No trial, no refunds</td>
+          <td>4.93/5 (200 Whop ratings)</td>
         </tr>
         <tr>
           <td>Warrior Trading</td>
@@ -169,14 +169,14 @@ export const postContent = {
     </table>
 
     <h2>Final Verdict</h2>
-    <p>Uncharted Territory earns its near-perfect rating. The combination of live education at scale, six distinct trading voices, Deepvue AI access, and a community culture that attracts serious traders makes it the clearest recommendation in its price range. At $89.99/28 days with a 7-day money-back guarantee, the cost of not trying it is higher than the cost of joining.</p>
+    <p>Uncharted Territory earns its near-perfect rating. The combination of live education at scale, six distinct trading voices, Deepvue AI access, and a community culture that attracts serious traders makes it the clearest recommendation in its price range. At $89.99 per 28 days, the cost of not trying it is higher than the cost of joining.</p>
     <p>If you are serious about improving your trading, whether you are a beginner building foundations or an experienced trader who wants a high-quality peer environment, UCT deserves a serious look.</p>
-    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory today, 7-day money-back guarantee &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory today &rarr;</strong></a></p>
 
     <h2>Frequently Asked Questions</h2>
 
     <h3>Is Uncharted Territory legitimate?</h3>
-    <p>Yes. UCT has been operating since 2022 with members of our active community and a 5.0/5 rating from 162 verified Whop reviews. The founders are active traders who trade live alongside members every day. There is nothing opaque or hype-driven about how UCT operates.</p>
+    <p>Yes. UCT has been operating since 2022 with members of our active community and a 4.93/5 rating from 200 Whop ratings. The founders are active traders who trade live alongside members every day. There is nothing opaque or hype-driven about how UCT operates.</p>
 
     <h3>Is Uncharted Territory suitable for beginners?</h3>
     <p>Absolutely. Multiple member reviews specifically mention being new to trading when they joined. The live Zoom format means beginners can watch experienced traders think through decisions in real time, which accelerates learning far faster than watching recorded courses. As one member noted: "I learned more in two weeks than in two months on my own."</p>
@@ -185,7 +185,7 @@ export const postContent = {
     <p>After the first month, Deepvue AI is available as a separate subscription at $150/month. UCT members typically find that by the end of the first month they have formed a clear view of whether Deepvue is worth continuing. Many do, because the scanner and AI terminal become core to their pre-market research workflow.</p>
 
     <h3>Can I cancel anytime?</h3>
-    <p>Yes. UCT is a rolling 28-day membership with no long-term contract. Cancel anytime directly through Whop. Additionally, there is a 7-day money-back guarantee if you decide UCT is not for you in the first week.</p>
+    <p>Yes. UCT is a rolling 28-day membership with no long-term contract. Cancel anytime directly through Whop. There is no free trial and no refund, so check the reviews first if you are unsure whether UCT is for you in the first week.</p>
 
     <h3>What trading styles does Uncharted Territory cover?</h3>
     <p>UCT covers day trading, swing trading, and options trading across six active traders. Bracco leads day trading, TSDR leads swing trading, and AlexJonesIA, Manrav, 1ChartMaster, and Jersace each bring additional specializations. The multi-style coverage is one of UCT's core advantages over single-style communities.</p>
@@ -198,7 +198,7 @@ export const postContent = {
     </div>
 
     <h2>About Uncharted Territory</h2>
-    <p>Uncharted Territory was founded in 2022 by Bracco (@Braczyy) and TSDR (@TSDR_Trading). It currently serves members of our active community and is rated 5.0/5 from 162 verified reviews on Whop. The community runs through Discord with daily live Zoom sessions at 7:30 AM ET, covering day trading, swing trading, and options. Six traders post real-time alerts with full reasoning throughout each session, and the community hosts 50+ nightly workshops per month.</p>
+    <p>Uncharted Territory was founded in 2022 by Bracco (@Braczyy) and TSDR (@TSDR_Trading). It currently serves members of our active community and is rated 4.93/5 from 200 Whop ratings on Whop. The community runs through Discord with daily live Zoom sessions at 9 AM ET, covering day trading, swing trading, and options. Six traders post real-time alerts with full reasoning throughout each session, and the community hosts 50+ nightly workshops per month.</p>
     <p>UCT's defining characteristic is that the founders trade live alongside members every single day. This is not a recorded-course platform with a Discord attached, it is an active trading environment where education happens in real time through observation and participation.</p>
 
     <h2>About Warrior Trading</h2>
@@ -237,7 +237,7 @@ export const postContent = {
         </tr>
         <tr>
           <td>Pre-Market Prep</td>
-          <td>Daily 7:30 AM ET Zoom</td>
+          <td>9 AM ET Zoom every market day</td>
           <td>Pre-market chatroom activity</td>
         </tr>
         <tr>
@@ -251,13 +251,13 @@ export const postContent = {
           <td>Large (exact not publicized)</td>
         </tr>
         <tr>
-          <td>Guarantee</td>
-          <td>7-day money-back</td>
+          <td>Trial / refunds</td>
+          <td>No trial, no refunds</td>
           <td>Varies by plan</td>
         </tr>
         <tr>
           <td>Verified Rating</td>
-          <td>5.0/5 (162 reviews, Whop)</td>
+          <td>4.93/5 (200 Whop ratings)</td>
           <td>Mixed third-party reviews</td>
         </tr>
         <tr>
@@ -302,13 +302,13 @@ export const postContent = {
       <li>You trade or want to learn multiple styles (day, swing, options)</li>
       <li>You learn best by watching professionals work in real time</li>
       <li>You want an active, engaged community rather than a platform to consume courses</li>
-      <li>You want a 7-day money-back guarantee with no long-term commitment</li>
+      <li>You want a plan you can cancel anytime with no long-term commitment</li>
     </ul>
 
     <h2>Verdict</h2>
-    <p>For the vast majority of traders, including beginners and those who have been at it for years, Uncharted Territory offers superior value at a significantly lower price. Six traders, multiple styles, 50+ monthly workshops, Deepvue AI free, and a 5.0/5 verified rating make the choice clear.</p>
+    <p>For the vast majority of traders, including beginners and those who have been at it for years, Uncharted Territory offers superior value at a significantly lower price. Six traders, multiple styles, 50+ monthly workshops, Deepvue AI free, and a 4.93/5 rating from 200 Whop ratings make the choice clear.</p>
     <p>Warrior Trading has a legitimate place in the ecosystem, particularly for its structured course content. But at more than twice the price for a narrower style focus, it is hard to recommend it over UCT unless you are specifically committed to small-cap day trading and want a curated course library over live education.</p>
-    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, $89.99/28 days with a 7-day money-back guarantee &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, $89.99 every 28 days &rarr;</strong></a></p>
   `,
 
   'best-trading-discord-communities-2026': `
@@ -319,9 +319,9 @@ export const postContent = {
     <h2>The Ranked List</h2>
 
     <h3>#1, Uncharted Territory</h3>
-    <p><strong>Price:</strong> $89.99/28 days | <strong>Styles:</strong> Day, Swing, Options | <strong>Rating:</strong> 5.0/5 (162 reviews)</p>
-    <p>Uncharted Territory is the clearest top recommendation for 2026. Founded in 2022 by day trader Bracco and swing trader TSDR, UCT now serves members of our active community across all experience levels. The community runs a daily 7:30 AM ET pre-market Zoom, 50+ nightly workshops per month, and real-time alerts from six traders who each explain their thesis in full.</p>
-    <p>The Deepvue AI inclusion, a $150/month platform available free for the first month, makes UCT the highest value-per-dollar community in this list by a meaningful margin. The 5.0/5 rating from 162 verified Whop reviews is the best verified rating of any community on this list.</p>
+    <p><strong>Price:</strong> $89.99/28 days | <strong>Styles:</strong> Day, Swing, Options | <strong>Rating:</strong> 4.93/5 (200 Whop ratings)</p>
+    <p>Uncharted Territory is the clearest top recommendation for 2026. Founded in 2022 by day trader Bracco and swing trader TSDR, UCT now serves members of our active community across all experience levels. The community runs a daily 9 AM ET Zoom, 50+ nightly workshops per month, and real-time alerts from six traders who each explain their thesis in full.</p>
+    <p>The Deepvue AI inclusion, a $150/month platform available free for the first month, makes UCT the highest value-per-dollar community in this list by a meaningful margin. The 4.93/5 rating from 200 Whop ratings is the best verified rating of any community on this list.</p>
     <blockquote>
       <p>"I joined UCT in September 2025 as someone relatively new to trading, and it's been one of the best decisions I've made on my journey so far."</p>
     </blockquote>
@@ -358,7 +358,7 @@ export const postContent = {
           <th>Price</th>
           <th>Styles</th>
           <th>Live Sessions/Month</th>
-          <th>Guarantee</th>
+          <th>Trial / refunds</th>
           <th>Verified Rating</th>
         </tr>
       </thead>
@@ -368,8 +368,8 @@ export const postContent = {
           <td>$89.99/28 days</td>
           <td>Day, Swing, Options</td>
           <td>50+</td>
-          <td>7-day money back</td>
-          <td>5.0/5 (162 reviews)</td>
+          <td>No trial, no refunds</td>
+          <td>4.93/5 (200 Whop ratings)</td>
         </tr>
         <tr>
           <td>Investors Underground</td>
@@ -413,13 +413,13 @@ export const postContent = {
       <li><strong>How much time can I dedicate each day?</strong> Day trading communities require active morning presence. Swing trading communities are more compatible with a job or busy schedule.</li>
       <li><strong>What is my budget?</strong> At $89.99/28 days, UCT is the most affordable premium option that does not sacrifice quality.</li>
       <li><strong>Do I want education or signals?</strong> Avoid any community that promises signals without explanation. Communities that teach you why are the ones that create lasting improvement.</li>
-      <li><strong>Is there a guarantee?</strong> Always look for a money-back guarantee. UCT's 7-day guarantee is one of the most straightforward in the space.</li>
+      <li><strong>What are the billing terms?</strong> Check for a trial or refund before you pay. UCT offers neither, so read its written Whop reviews first and weigh that against the price.</li>
     </ul>
 
     <h2>Conclusion</h2>
     <p>The trading community landscape in 2026 has matured significantly. The days of anonymous Discord servers selling pump-and-dump alerts are increasingly replaced by legitimate communities run by real traders with verifiable track records. The communities on this list represent the best of what is available, with Uncharted Territory leading the pack on value, content volume, and verified member satisfaction.</p>
     <p>If you are serious about your trading development, the right community is not a cost, it is an investment. The question is whether to spend $89.99 for UCT's level of access and education, or continue losing more than that each month by trading without structure or support.</p>
-    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, 7-day money-back guarantee, cancel anytime &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, cancel anytime &rarr;</strong></a></p>
   `,
 
   'what-is-pre-market-trading': `
@@ -486,8 +486,8 @@ export const postContent = {
     <p>Pre-market trading is genuinely harder than regular session trading. Spreads are wider, volume is thinner, and moves can be more violent and unpredictable. Many retail traders skip it entirely and wonder why they always seem to be late to the best moves.</p>
     <p>The traders who consistently profit in the regular session are almost always doing substantial work in the pre-market. They have identified their targets, understand the narrative around each stock, and have a precise plan before 9:30 AM. When the open arrives, they are executing a plan, not improvising.</p>
 
-    <h2>How Uncharted Territory's 7:30 AM Zoom Uses Pre-Market</h2>
-    <p>Uncharted Territory's daily 7:30 AM ET Zoom is specifically designed to deliver the pre-market edge to every member. Every trading morning, Bracco and the UCT team go live and cover:</p>
+    <h2>How Uncharted Territory's 9 AM ET Zoom Uses Pre-Market</h2>
+    <p>Uncharted Territory's 9 AM ET Zoom is specifically designed to deliver the pre-market edge to every member. Every trading morning, Bracco and the UCT team go live and cover:</p>
     <ul>
       <li>What futures are doing and what it means for the day's bias</li>
       <li>Stocks that gapped up or down significantly and why</li>
@@ -495,7 +495,7 @@ export const postContent = {
       <li>Which setups have the highest conviction and why</li>
       <li>Specific entry triggers, stop levels, and targets</li>
     </ul>
-    <p>Members who attend the 7:30 AM Zoom do not have to spend hours doing pre-market research from scratch, they get a professional briefing that would take a solo trader significantly longer to replicate. The time savings alone make the membership worth it for many active traders.</p>
+    <p>Members who attend the 9 AM ET Zoom do not have to spend hours doing pre-market research from scratch, they get a professional briefing that would take a solo trader significantly longer to replicate. The time savings alone make the membership worth it for many active traders.</p>
     <blockquote>
       <p>"Uncharted has been an absolute game changer for my trading. The education provided from daily live trading, watch list sessions, and trade reviews is second to none."</p>
     </blockquote>
@@ -511,8 +511,8 @@ export const postContent = {
     </ul>
 
     <h2>Ready to Level Up Your Pre-Market Prep?</h2>
-    <p>The most effective shortcut to a professional pre-market routine is watching professionals do it live, every day. Uncharted Territory's 7:30 AM Zoom gives you exactly that, five days a week, with six traders who explain every decision they make.</p>
-    <p>At $89.99 per 28 days with a 7-day money-back guarantee, the cost of missing a single good trade setup you would have caught with proper pre-market prep likely exceeds the membership fee.</p>
+    <p>The most effective shortcut to a professional pre-market routine is watching professionals do it live, every day. Uncharted Territory's 9 AM ET Zoom gives you exactly that, five days a week, with six traders who explain every decision they make.</p>
+    <p>At $89.99 per 28 days, the cost of missing a single good trade setup you would have caught with proper pre-market prep likely exceeds the membership fee.</p>
     <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and get daily professional pre-market prep &rarr;</strong></a></p>
   `,
 
@@ -529,7 +529,7 @@ export const postContent = {
       <li><strong>Manufactured urgency:</strong> "This is setting up right now, get in!" creates fear of missing out and encourages impulsive trading, the opposite of what disciplined traders need.</li>
       <li><strong>Cherry-picked results:</strong> Screenshots of only winning trades. No discussion of losses, risk management, or what went wrong on bad setups. Real traders lose regularly, any community pretending otherwise is lying.</li>
       <li><strong>Anonymous or invisible moderators:</strong> You do not know who is running the room, what their actual track record is, or whether they trade with real money. They disappear when asked direct questions.</li>
-      <li><strong>No guarantee:</strong> Legitimate communities stand behind their product. A complete absence of any refund policy signals low confidence in the product itself.</li>
+      <li><strong>Hidden billing terms:</strong> You cannot find the price, the renewal period or the refund terms until after you pay.</li>
     </ul>
 
     <h2>What Good Trading Communities Look Like</h2>
@@ -539,7 +539,7 @@ export const postContent = {
       <li><strong>Active founders who are real traders:</strong> The best communities are run by people who trade live alongside members daily. Their performance and reasoning is visible in real time, not just in curated highlights.</li>
       <li><strong>Loss and mistake analysis:</strong> The most educational content in any trading community is a honest post-mortem on a bad trade. Communities that do this regularly are building real traders, not followers.</li>
       <li><strong>Multiple styles and perspectives:</strong> Markets do not have one right approach. Communities with multiple traders across different styles help you find your edge through exposure, not prescription.</li>
-      <li><strong>A guarantee:</strong> A 7-day money-back guarantee signals the community believes in its own product. It lowers the barrier to trying, which legitimate communities welcome.</li>
+      <li><strong>Clear billing terms:</strong> Know before you pay whether there is a trial or refund. UCT states plainly that it has neither. It lowers the barrier to trying, which legitimate communities welcome.</li>
     </ul>
 
     <h2>The 5 Signs a Trading Discord Is Worth Paying For</h2>
@@ -570,12 +570,12 @@ export const postContent = {
 
     <h2>The True Cost of Going It Alone</h2>
     <p>Many traders resist paying for community membership on principle. The logic goes: "I should be able to learn this on my own from free resources." This is true in theory. In practice, it costs orders of magnitude more.</p>
-    <p>The average losing retail trader does not lose money on a single catastrophic event. They lose it gradually, through overtrading, poor position sizing, FOMO entries, and failure to cut losses. These are all behavioral patterns that a quality community actively addresses and corrects. The cost of one year of self-directed bad habits can easily exceed $5,000 in real losses and opportunity cost. A year of UCT membership costs less than $1,050, and comes with a 7-day money-back guarantee if it turns out not to be for you.</p>
+    <p>The average losing retail trader does not lose money on a single catastrophic event. They lose it gradually, through overtrading, poor position sizing, FOMO entries, and failure to cut losses. These are all behavioral patterns that a quality community actively addresses and corrects. The cost of one year of self-directed bad habits can easily exceed $5,000 in real losses and opportunity cost. A year of UCT membership costs less than $1,050, and the annual plan is $899 a year. There is no free trial and no refund.</p>
 
     <h2>Our Recommendation</h2>
     <p>If you are an active or aspiring active trader who wants structured daily guidance, live expert observation, and a community of serious traders, <strong>Uncharted Territory is our top recommendation</strong>.</p>
-    <p>Founded in 2022, rated 5.0/5 from 162 verified Whop reviews, with six active traders across day, swing, and options, and a free month of Deepvue AI ($150 value) bundled in, it passes every test we described above with room to spare.</p>
-    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, 7-day money-back guarantee, cancel anytime &rarr;</strong></a></p>
+    <p>Founded in 2022, rated 4.93/5 from 200 Whop ratings, with six active traders across day, swing, and options, and a free month of Deepvue AI ($150 value) bundled in, it passes every test we described above with room to spare.</p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, cancel anytime &rarr;</strong></a></p>
   `,
 
   'day-trading-vs-swing-trading': `
@@ -676,7 +676,7 @@ export const postContent = {
     <p>Most serious traders eventually develop competence in both. Having a swing portfolio that runs in the background while you focus on intraday trades is an efficient use of capital and diversifies your trading income across timeframes.</p>
 
     <h2>How Uncharted Territory Covers Both Styles</h2>
-    <p>UCT's founding structure, Bracco as the day trader, TSDR as the swing trader, was deliberately built to serve both styles within one community. The 7:30 AM Zoom covers pre-market setups for intraday plays alongside swing candidates that TSDR has been tracking for days or weeks. Members can follow both traders simultaneously and observe how professionals in each style approach the same market environment differently.</p>
+    <p>UCT's founding structure, Bracco as the day trader, TSDR as the swing trader, was deliberately built to serve both styles within one community. The 9 AM ET Zoom covers pre-market setups for intraday plays alongside swing candidates that TSDR has been tracking for days or weeks. Members can follow both traders simultaneously and observe how professionals in each style approach the same market environment differently.</p>
     <p>This dual coverage is unusual and genuinely valuable. At most trading communities, you choose a style and that is all you get. At UCT, you get six traders across multiple styles for $89.99/28 days, which means the membership becomes a legitimate education whether you are a day trader, swing trader, or building competence in both.</p>
     <blockquote>
       <p>"You'll learn more in this room in a few days than you will in a year in 99% of other trading rooms."</p>
@@ -708,7 +708,7 @@ export const postContent = {
       <li><strong>6:45 AM ET:</strong> Open Deepvue scanner. Filter for stocks gapping more than 3% on above-average volume. In 3 minutes, you have a list of candidates instead of 30 minutes of manual scanning.</li>
       <li><strong>7:00 AM ET:</strong> Use the AI terminal to quickly pull up short float, analyst sentiment, and recent news for the top 5 names on the scanner list.</li>
       <li><strong>7:20 AM ET:</strong> Check Deepvue AI ratings on each candidate. Deprioritize any names with weak composite scores that do not align with your technical read.</li>
-      <li><strong>7:30 AM ET:</strong> Join UCT's Zoom with a refined watchlist already in hand. Use the Zoom to compare your prep with Bracco's analysis and update your plan accordingly.</li>
+      <li><strong>9:00 AM ET:</strong> Join UCT's Zoom with a refined watchlist already in hand. Use the Zoom to compare your prep with Bracco's analysis and update your plan accordingly.</li>
     </ul>
     <p>This workflow is dramatically more efficient than anything achievable without a platform like Deepvue. It is the difference between showing up to the Zoom with a vetted shortlist versus a raw list of 20+ names that you have not had time to evaluate properly.</p>
 
@@ -875,16 +875,16 @@ export const postContent = {
     <p>Look for: regular workshops on trading concepts, post-trade reviews (especially of losses), pre-market context sessions that explain market behavior, and discussions that go beyond "what to buy" into "why this, at this level, with this risk."</p>
 
     <h2>Criterion 4: Verifiable Reviews from Real Members</h2>
-    <p>Any community can produce testimonials. Not any community has 162 verified reviews averaging 5.0/5 on a third-party platform where review fraud is actively monitored. When evaluating a community, look for reviews on Whop, Trustpilot, or similar platforms, not screenshots of Discord DMs that could be fabricated in thirty seconds.</p>
+    <p>Any community can produce testimonials. Not any community has 200 ratings averaging 4.93/5 on a third-party platform where review fraud is actively monitored. When evaluating a community, look for reviews on Whop, Trustpilot, or similar platforms, not screenshots of Discord DMs that could be fabricated in thirty seconds.</p>
     <p>Volume matters too. A single glowing review could be a friend. A hundred consistent reviews from verified purchasers represents actual member experience. Read the negative reviews as carefully as the positive ones, how a community responds to criticism reveals character.</p>
 
     <h2>Criterion 5: Multiple Styles or Honest Style Focus</h2>
     <p>The best communities either cover multiple trading styles honestly or are transparently focused on one style without pretending to be more. A community that claims to serve all traders but only has day trading content will fail swing traders and options traders who join it.</p>
     <p>Multi-style coverage, like Uncharted Territory's six traders across day, swing, and options, is rare and genuinely valuable. If you find it at a reasonable price, weight it heavily in your evaluation.</p>
 
-    <h2>Criterion 6: A Money-Back Guarantee</h2>
-    <p>A community that will not offer a money-back guarantee does not believe in its own product enough to let you verify it before committing. Legitimate communities with genuinely satisfied members have nothing to fear from a trial period. They know most people who try will stay.</p>
-    <p>A 7-day money-back guarantee is the minimum standard for a community worth paying for. It reduces your risk to zero during the evaluation period and signals confidence from the operators.</p>
+    <h2>Criterion 6: Billing Terms Stated Up Front</h2>
+    <p>Before you pay, you should know the exact price, how often it renews, whether there is a trial, and whether refunds exist. A community that hides any of these is asking you to find out the hard way.</p>
+    <p>Trials and refunds are a plus, not a given. Uncharted Territory, for example, states on Whop that it offers no free trial and no refunds, so the honest way to evaluate it is to read the written member reviews (we republish all of them on our <a href="/reviews">reviews page</a>) before committing to a 28-day cycle.</p>
 
     <h2>Criterion 7: Cancel Anytime, No Long-Term Contracts</h2>
     <p>Any community that requires a 3-month or annual commitment upfront is betting you will not like it enough to stay month-to-month. The best communities operate on rolling monthly or 28-day cycles because they are confident enough in the ongoing value to earn your continued subscription every period.</p>
@@ -897,7 +897,7 @@ export const postContent = {
       <li>Anonymous or unverifiable moderators who never show their face or real name</li>
       <li>Pumping specific small-cap stocks without educational context</li>
       <li>High-pressure upsell tactics ("limited spots available")</li>
-      <li>No refund policy or hostile responses to refund requests</li>
+      <li>Refund and cancellation terms that are hidden, vague or contradicted after purchase</li>
       <li>Discord servers with thousands of members but no live educational sessions</li>
     </ul>
 
@@ -909,7 +909,7 @@ export const postContent = {
       <li>Multiple traders with distinct voices and styles</li>
       <li>100+ verified third-party reviews with consistently high ratings</li>
       <li>Transparent pricing with no hidden fees or mandatory upsells</li>
-      <li>A money-back guarantee with a clear, accessible refund process</li>
+      <li>Billing, renewal and refund terms stated plainly before you pay</li>
     </ul>
 
     <h2>Applying These Criteria to Uncharted Territory</h2>
@@ -940,7 +940,7 @@ export const postContent = {
         </tr>
         <tr>
           <td>Verifiable reviews</td>
-          <td>5.0/5 from 162 verified Whop reviews</td>
+          <td>4.93/5 from 200 Whop ratings</td>
           <td>Yes</td>
         </tr>
         <tr>
@@ -949,9 +949,9 @@ export const postContent = {
           <td>Yes</td>
         </tr>
         <tr>
-          <td>Money-back guarantee</td>
-          <td>7-day money-back, no questions</td>
-          <td>Yes</td>
+          <td>Trial / refunds</td>
+          <td>No trial, no refunds (stated on Whop)</td>
+          <td>Not checked by us</td>
         </tr>
         <tr>
           <td>Cancel anytime</td>
@@ -971,11 +971,11 @@ export const postContent = {
   'uncharted-territory-vs-bear-bull-traders': `
     <div class="quick-verdict">
       <h2>TL;DR</h2>
-      <p><strong>Uncharted Territory wins on value, style coverage, and live session volume.</strong> Bear Bull Traders at $99/month is a credible, education-focused day trading community. UCT at $89.99/28 days covers more styles (day, swing, options), runs more sessions per month (50+), includes Deepvue AI free, and carries a better verified rating (5.0/5 from 162 reviews vs. Bear Bull's generally positive but less quantified ratings). For most traders, UCT is the stronger choice at a lower effective price.</p>
+      <p><strong>Uncharted Territory wins on value, style coverage, and live session volume.</strong> Bear Bull Traders at $99/month is a credible, education-focused day trading community. UCT at $89.99/28 days covers more styles (day, swing, options), runs more sessions per month (50+), includes Deepvue AI free, and carries a better verified rating (4.93/5 from 200 ratings vs. Bear Bull's generally positive but less quantified ratings). For most traders, UCT is the stronger choice at a lower effective price.</p>
     </div>
 
     <h2>About Uncharted Territory</h2>
-    <p>Uncharted Territory was founded in 2022 by Bracco and TSDR. It has grown to members of our active community and holds a 5.0/5 rating from 162 verified Whop reviews. The community is built around a daily 7:30 AM ET pre-market Zoom, 50+ nightly workshops per month, and real-time alerts from six active traders across day, swing, and options styles. Each alert includes full reasoning, entry, stop, target, and thesis. New members receive one free month of Deepvue AI ($150 standalone value) with their membership.</p>
+    <p>Uncharted Territory was founded in 2022 by Bracco and TSDR. It has grown to members of our active community and holds a 4.93/5 rating from 200 Whop ratings. The community is built around a daily 9 AM ET Zoom, 50+ nightly workshops per month, and real-time alerts from six active traders across day, swing, and options styles. Each alert includes full reasoning, entry, stop, target, and thesis. New members receive one free month of Deepvue AI ($150 standalone value) with their membership.</p>
 
     <h2>About Bear Bull Traders</h2>
     <p>Bear Bull Traders was founded by Dr. Andrew Aziz, whose 2015 book "How to Day Trade for a Living" became one of the best-selling trading books for retail investors. The community focuses primarily on day trading with live chat room access, recorded educational content, and a library of video courses. At $99/month, it is priced in the same general range as UCT and targets a similar audience of serious retail traders seeking structure and education.</p>
@@ -1013,7 +1013,7 @@ export const postContent = {
         </tr>
         <tr>
           <td>Pre-Market Prep</td>
-          <td>Daily 7:30 AM ET Zoom</td>
+          <td>9 AM ET Zoom every market day</td>
           <td>Pre-market chat activity</td>
         </tr>
         <tr>
@@ -1023,7 +1023,7 @@ export const postContent = {
         </tr>
         <tr>
           <td>Verified Rating</td>
-          <td>5.0/5 (162 Whop reviews)</td>
+          <td>4.93/5 (200 Whop ratings)</td>
           <td>Generally positive (less quantified)</td>
         </tr>
         <tr>
@@ -1032,8 +1032,8 @@ export const postContent = {
           <td>~2015</td>
         </tr>
         <tr>
-          <td>Money-back Guarantee</td>
-          <td>7-day money-back</td>
+          <td>Trial / refunds</td>
+          <td>No trial, no refunds</td>
           <td>Limited (varies by plan)</td>
         </tr>
         <tr>
@@ -1079,14 +1079,14 @@ export const postContent = {
       <li>You want multi-style coverage (day, swing, and options in one membership)</li>
       <li>You want the highest live session volume in this price range (50+ workshops/month)</li>
       <li>You want Deepvue AI included as a research tool</li>
-      <li>You prioritize the best verified rating in the space (5.0/5)</li>
-      <li>You want a 7-day money-back guarantee as a risk-free trial</li>
+      <li>You prioritize a strong verified rating (4.93/5 from 200 Whop ratings)</li>
+      <li>You want the option of an annual plan ($899 a year)</li>
     </ul>
 
     <h2>Verdict</h2>
     <p>Bear Bull Traders is a legitimate, well-run community that has served day traders well since 2015. It is not a bad choice. But for most traders evaluating both options in 2026, Uncharted Territory offers more, more styles, more live sessions, more tools, and a stronger verified track record, at a lower price point.</p>
-    <p>The 7-day money-back guarantee on UCT means the decision is easy to verify yourself with zero financial risk. Try it, attend a week of Zooms, participate in the Discord, and decide with firsthand experience rather than reading alone.</p>
-    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, 7-day money-back guarantee &rarr;</strong></a></p>
+    <p>UCT has no free trial and no refunds, so verify the decision with the member reviews and the free Sunday material before you commit financial risk. Try it, attend a week of Zooms, participate in the Discord, and decide with firsthand experience rather than reading alone.</p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory &rarr;</strong></a></p>
   `,
 
   'trading-psychology-for-beginners': `
@@ -1132,7 +1132,7 @@ export const postContent = {
     <p>After any significant loss, implement a mandatory pause before the next trade. 15 minutes minimum. Walk away from the screens. Breathe. Drink water. Return only when you can honestly say you are making the next decision based on market analysis rather than emotional momentum.</p>
 
     <h2>How Uncharted Territory's Structure Helps</h2>
-    <p>UCT's structure directly addresses the psychology problems that destroy retail traders. The 7:30 AM daily Zoom builds the pre-market planning habit that eliminates most FOMO entries before the market opens. The nightly workshops frequently cover psychological topics, when to sit out, how to handle drawdowns, and what to do after a bad day.</p>
+    <p>UCT's structure directly addresses the psychology problems that destroy retail traders. The 9 AM ET Zoom builds the pre-market planning habit that eliminates most FOMO entries before the market opens. The nightly workshops frequently cover psychological topics, when to sit out, how to handle drawdowns, and what to do after a bad day.</p>
     <p>Most importantly, the constant exposure to experienced traders who demonstrate disciplined behavior under real market pressure is the most effective psychological education available. You cannot learn trading discipline by reading about it. You learn it by watching it, repeatedly, until it becomes your own default response.</p>
     <blockquote>
       <p>"You'll learn more in this room in a few days than you will in a year in 99% of other trading rooms."</p>

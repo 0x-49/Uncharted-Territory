@@ -79,18 +79,18 @@ function SidebarCTA() {
 
       <div className="flex items-center gap-2 mb-3">
         <StarRating />
-        <span className="text-white/50 text-xs">5.0 (162 reviews)</span>
+        <span className="text-white/50 text-xs">4.93 from 200 ratings on Whop</span>
       </div>
 
       <p className="text-white/60 text-sm leading-relaxed mb-4">
-        Daily pre-market Zoom, live alerts from 6 expert traders, nightly workshops &amp; Deepvue AI free.
+        A 9 AM ET Zoom every market morning, live options flow and news, and trade ideas from a team of traders.
       </p>
 
       <div className="flex items-baseline gap-1 mb-1">
         <span className="font-display text-3xl text-white tracking-wide">$89.99</span>
         <span className="text-white/40 text-sm">/ 28 days</span>
       </div>
-      <p className="text-white/55 text-xs mb-5">7-day money-back guarantee - Cancel anytime</p>
+      <p className="text-white/55 text-xs mb-5">or $899 a year. No free trial, no refunds. Cancel anytime in Whop.</p>
 
       <a
         href={AFFILIATE_LINK}
@@ -188,12 +188,12 @@ export default function BlogPostPage({ params }) {
     datePublished: post.date,
     dateModified: post.date,
     author: {
-      "@type": "Person",
-      name: post.author || "Max Yao",
+      "@type": "Organization",
+      name: "JoinUnchartedTerritory editorial team",
       url: "https://joinunchartedterritory.com",
     },
     publisher: { "@type": "Organization", name: "JoinUnchartedTerritory (independent guide)", url: "https://joinunchartedterritory.com/" },
-    about: { "@type": "Organization", name: "Uncharted Territory", sameAs: ["https://whop.com/uncharted-territory/uncharted?a=digitalartlab"] },
+    about: { "@type": "Organization", name: "Uncharted Territory", sameAs: ["https://x.com/TSDR_Trading", "https://x.com/Braczyy"] },
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": `https://joinunchartedterritory.com/blog/${post.slug}`,
@@ -302,7 +302,7 @@ export default function BlogPostPage({ params }) {
                     Join Uncharted Territory Today
                   </h3>
                   <p className="text-white/50 text-sm leading-relaxed mb-5">
-                    traders. Daily pre-market Zoom. Live alerts with full reasoning. Deepvue AI included free. 7-day money-back guarantee.
+                    A 9 AM ET Zoom every market morning, live options flow and news, and recorded workshops. $89.99 every 28 days or $899 a year.
                   </p>
                   <a
                     href={AFFILIATE_LINK}
@@ -330,7 +330,7 @@ export default function BlogPostPage({ params }) {
                     </h2>
                     <p className="text-white/50 text-base leading-relaxed mb-8 max-w-xl mx-auto">
                       Join traders getting daily pre-market prep, live alerts with full reasoning, and weekly
-                      workshops. 7-day money-back guarantee.
+                      workshops. $89.99 every 28 days or $899 a year.
                     </p>
                     <a
                       href={AFFILIATE_LINK}
@@ -343,7 +343,7 @@ export default function BlogPostPage({ params }) {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                       </svg>
                     </a>
-                    <p className="text-white/50 text-xs mt-4">$89.99 / 28 days - Cancel anytime - 7-day guarantee</p>
+                    <p className="text-white/50 text-xs mt-4">$89.99 / 28 days or $899 / year. No free trial, no refunds.</p>
                   </div>
                 </div>
               </section>

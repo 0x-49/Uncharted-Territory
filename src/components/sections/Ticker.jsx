@@ -1,8 +1,8 @@
 const statusItems = [
-  { label: 'Pre-Market', time: '7:30 AM ET', active: true },
-  { label: 'Live Trading', time: '9:30 AM - 4:00 PM ET', active: true },
-  { label: 'After-Hours', time: '4:00 PM - 8:00 PM ET', active: false },
-  { label: 'Sunday Scan', time: 'Weekly', active: false },
+  { label: 'Live Zoom', time: '9:00 AM ET', active: true },
+  { label: 'Market Open', time: '9:30 AM ET', active: true },
+  { label: 'Recap', time: 'Same day', active: false },
+  { label: 'Sunday Scans', time: 'Weekly', active: false },
 ]
 
 export default function Ticker() {
@@ -39,7 +39,7 @@ export default function Ticker() {
             rel="noopener noreferrer"
             className="text-xs text-ut-amber hover:text-ut-ambers transition-colors font-medium flex-shrink-0"
           >
-            Start Free Trial →
+            See plans on Whop
           </a>
         </div>
       </div>

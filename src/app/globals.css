@@ -343,3 +343,67 @@ html {
 }
 
 /* No reveal fallback needed — content is visible by default; JS opts in to hide-then-reveal */
+
+/* ─── Stage 2 motion layer (8 Dec 2026) ─────────────────────────────
+   Every animation below ENDS on the fully visible state and starts from a
+   visible-enough state, so static shots, JS-off and reduced motion show content. */
+.ut-hero-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.018) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 60% 30%, #000 30%, transparent 75%);
+}
+.ut-ping { animation: utPing 1.8s cubic-bezier(0,0,0.2,1) infinite; }
+@keyframes utPing { 75%, 100% { transform: scale(2.2); opacity: 0; } }
+
+.ut-draw { stroke-dashoffset: 0; animation: utRouteDraw 2.6s cubic-bezier(0.65,0,0.35,1) 0.2s both; }
+@keyframes utRouteDraw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+.ut-route { animation: utRouteMarch 30s linear 2.8s infinite; }
+@keyframes utRouteMarch { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -1000; } }
+.ut-pin { animation: utPinIn 0.6s cubic-bezier(0.16,1,0.3,1) var(--d, 0s) both; transform-box: fill-box; transform-origin: center; }
+@keyframes utPinIn { from { opacity: 0.15; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.ut-pin-halo { animation: utHalo 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes utHalo { 0%,100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(1.45); opacity: 0.35; } }
+.ut-flag { animation: utPinIn 0.6s ease 2.6s both; }
+.ut-contours path { animation: utDrift 9s ease-in-out calc(var(--i) * -1.2s) infinite alternate; }
+@keyframes utDrift { from { transform: translateY(0); } to { transform: translateY(6px); } }
+.ut-ring { animation: utRing 6s ease-in-out calc(var(--i) * -1.5s) infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes utRing { 0%,100% { opacity: 0.5; } 50% { opacity: 1; } }
+.ut-compass { animation: utSpin 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes utSpin { to { rotate: 360deg; } }
+
+/* Expedition trail (signature device, part 2) */
+.ut-trail { display: none; }
+.ut-trail[data-on="1"] { display: block; position: fixed; z-index: 60; pointer-events: none; --p: 0; }
+@media (min-width: 1280px) {
+  .ut-trail[data-on="1"] { left: 22px; top: 96px; bottom: calc(var(--dock-h, 64px) + 24px); width: 22px; }
+  .ut-trail-track, .ut-trail-fill { position: absolute; left: 10px; top: 0; width: 2px; height: 100%;
+    background-image: repeating-linear-gradient(to bottom, currentColor 0 7px, transparent 7px 14px); }
+  .ut-trail-track { color: rgba(255,255,255,0.10); }
+  .ut-trail-fill { color: #f59e0b; clip-path: inset(0 0 calc((1 - var(--p)) * 100%) 0); }
+  .ut-trail-head { position: absolute; left: 0; top: calc(var(--p) * 100%); transform: translateY(-50%) rotate(calc(var(--p) * 540deg)); }
+}
+@media (max-width: 1279.98px) {
+  .ut-trail[data-on="1"] { left: 0; right: 0; top: 0; height: 3px; }
+  .ut-trail-track { display: none; }
+  .ut-trail-fill { position: absolute; inset: 0; background-image: repeating-linear-gradient(to right, #f59e0b 0 8px, transparent 8px 13px);
+    clip-path: inset(0 calc((1 - var(--p)) * 100%) 0 0); }
+  .ut-trail-head { display: none; }
+}
+
+/* Swipeable carousel */
+.ut-carousel { scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: rgba(245,158,11,0.4) transparent; overscroll-behavior-x: contain; }
+.ut-carousel > * { scroll-snap-align: start; }
+
+/* Sticky CTA choreography: the CTA row collapses while the hero CTA is on screen and
+   slides up above the cookie banner once you scroll past it. */
+.ut-dock-cta { display: grid; grid-template-rows: 1fr; transition: grid-template-rows 0.45s cubic-bezier(0.16,1,0.3,1), opacity 0.3s ease; }
+.ut-dock-cta > div { overflow: hidden; min-height: 0; }
+.ut-dock-cta[data-hidden="1"] { grid-template-rows: 0fr; opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-init.reveal, .reveal-init.reveal-scale, .reveal-init.reveal-left { opacity: 1 !important; transform: none !important; }
+  .ut-route, .ut-draw { animation: none !important; stroke-dashoffset: 0 !important; }
+  .ut-pin, .ut-flag, .ut-pin-halo, .ut-contours path, .ut-ring, .ut-compass, .ut-ping { animation: none !important; opacity: 1; }
+}

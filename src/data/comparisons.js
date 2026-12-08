@@ -25,14 +25,14 @@ export const comparisons = [
       { feature: 'Trading styles covered',      uct: 'Day, swing, options',              competitor: 'Day (small-cap momentum)',       edge: 'uct' },
       { feature: 'Number of active traders',    uct: 'Six traders',                      competitor: 'One primary (Ross Cameron)',     edge: 'uct' },
       { feature: 'Live sessions per month',     uct: '50+ workshops + daily Zoom',       competitor: 'Daily chatroom (live)',          edge: 'uct' },
-      { feature: 'Pre-market prep',             uct: 'Daily 7:30 AM ET Zoom',            competitor: 'Pre-market chatroom activity',   edge: 'tie' },
+      { feature: 'Pre-market prep',             uct: '9 AM ET Zoom every market day',            competitor: 'Pre-market chatroom activity',   edge: 'tie' },
       { feature: 'Bonus tools',                 uct: 'Deepvue AI bundled (1 mo free)',   competitor: 'Warrior Scanner bundled',        edge: 'tie' },
-      { feature: 'Money-back / trial',          uct: '7-day money-back guarantee',       competitor: 'Varies per package',             edge: 'uct' },
+      { feature: 'Trial / refunds',             uct: 'No free trial, no refunds',       competitor: 'Varies per package',             edge: 'tie' },
       { feature: 'Best for',                    uct: 'Traders who want diverse styles + lower cost', competitor: 'Pure small-cap momentum day traders' },
     ],
     whoEachOneIsFor: {
       uct:
-        "Traders who want to stress-test multiple styles (day, swing, options) under one roof, with a daily live Zoom and a sub-$100 price point. The 7-day money-back guarantee removes the financial risk of finding out.",
+        "Traders who want to stress-test multiple styles (day, swing, options) under one roof, with a daily live Zoom and a sub-$100 price point. There is no free trial and no refund, so read the 162 written Whop reviews first.",
       competitor:
         "Pure small-cap momentum day traders who want a recognised brand, a structured course library and the Warrior Scanner — and are happy to pay $199+/mo for that focus.",
     },
@@ -57,7 +57,7 @@ export const comparisons = [
     competitorWeaknesses: [
       'Primary focus is day trading — narrower style coverage',
       'No bundled AI / charting platform comparable to Deepvue AI',
-      'Verified-rating signal less quantified than UCT\'s 5.0 / 162 reviews on Whop',
+      'Verified-rating signal less quantified than UCT\'s 4.93 from 200 ratings on Whop',
       'Slightly higher monthly price ($99 vs $89.99)',
     ],
     comparisonTable: [
@@ -65,9 +65,9 @@ export const comparisons = [
       { feature: 'Trading styles covered',      uct: 'Day, swing, options',              competitor: 'Day trading (primary focus)',    edge: 'uct' },
       { feature: 'Number of active traders',    uct: 'Six traders',                      competitor: 'Multiple moderators',            edge: 'tie' },
       { feature: 'Live sessions per month',     uct: '50+ workshops + daily Zoom',       competitor: 'Daily chatroom + some workshops', edge: 'uct' },
-      { feature: 'Pre-market prep',             uct: 'Daily 7:30 AM ET Zoom',            competitor: 'Pre-market chat activity',       edge: 'uct' },
+      { feature: 'Pre-market prep',             uct: '9 AM ET Zoom every market day',            competitor: 'Pre-market chat activity',       edge: 'uct' },
       { feature: 'Bonus tools',                 uct: 'Deepvue AI (1 mo free, ~$150 value)', competitor: 'Course library access',       edge: 'uct' },
-      { feature: 'Verified rating signal',      uct: '5.0 / 162 reviews on Whop',        competitor: 'Generally positive, less quantified', edge: 'uct' },
+      { feature: 'Verified rating signal',      uct: '4.93 from 200 ratings on Whop',        competitor: 'Generally positive, less quantified', edge: 'uct' },
       { feature: 'Founder visibility',          uct: 'Bracco + TSDR active in community', competitor: 'Dr. Andrew Aziz, public profile', edge: 'tie' },
       { feature: 'Best for',                    uct: 'Traders who want diverse styles + bundled tooling', competitor: 'Pure day traders who want structured course content' },
     ],
@@ -78,7 +78,7 @@ export const comparisons = [
         "Day traders who want a long-established brand, a deep beginner-friendly course library, and learning under Dr. Andrew Aziz's public methodology.",
     },
     bottomLine:
-      "If you want a pure day-trading focus and value a long-running, course-driven brand led by Dr. Andrew Aziz, Bear Bull Traders is a credible choice. If you want broader style coverage, bundled AI tools and a slightly lower price — with a verified 5.0 rating on Whop to back it — Uncharted Territory is the stronger value.",
+      "If you want a pure day-trading focus and value a long-running, course-driven brand led by Dr. Andrew Aziz, Bear Bull Traders is a credible choice. If you want broader style coverage, bundled AI tools and a slightly lower price, with a 4.93 rating from 200 Whop ratings to back it, Uncharted Territory is the stronger value.",
   },
 ];
 

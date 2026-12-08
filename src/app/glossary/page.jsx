@@ -714,8 +714,8 @@ export default function GlossaryPage() {
             }}
           >
             {[
-              { value: 'active', label: 'Active Members' },
-              { value: '5.0/5', label: '162 Verified Reviews' },
+              { value: '200', label: 'Ratings on Whop' },
+              { value: '4.93/5', label: 'Whop average, 8 Dec 2026' },
               { value: '50+', label: 'Live Sessions / Month' },
               { value: '$89.99', label: 'Per 28 Days' },
             ].map((stat) => (
@@ -748,10 +748,10 @@ export default function GlossaryPage() {
             }}
           >
             {[
-              'Daily 7:30 AM ET pre-market Zoom',
+              '9 AM ET live Zoom every market day',
               '6 expert traders (day + swing + options)',
-              'Deepvue AI free for 1 month ($150 value)',
-              '7-day money-back guarantee',
+              'Every session recorded, recap same day',
+              '$899 a year option',
             ].map((feature) => (
               <span
                 key={feature}
@@ -800,7 +800,7 @@ export default function GlossaryPage() {
               marginTop: '12px',
             }}
           >
-            $89.99 per 28 days &bull; Cancel anytime &bull; 7-day money-back guarantee
+            $89.99 per 28 days or $899 a year &bull; No free trial, no refunds &bull; Cancel anytime
           </p>
         </section>
       </main>

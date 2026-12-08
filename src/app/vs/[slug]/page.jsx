@@ -89,9 +89,9 @@ export default function VsPage({ params }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold text-sm px-6 py-3 rounded-xl transition-all no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.4)] hover:scale-[1.02]"
               >
-                Try Uncharted Territory — $89.99 / 28 days →
+                Try Uncharted Territory: $89.99 / 28 days →
               </a>
-              <span className="font-mono text-xs text-white/55">7-day money-back · cancel anytime</span>
+              <span className="font-mono text-xs text-white/55">No free trial, no refunds · cancel anytime</span>
             </div>
           </header>
 
@@ -108,8 +108,8 @@ export default function VsPage({ params }) {
               </div>
               <h2 className="font-display text-xl text-white tracking-wide mb-3">Six traders, one daily live Zoom</h2>
               <p className="text-white/70 text-sm leading-relaxed">
-                Day, swing and options coverage with a daily 7:30 AM ET pre-market Zoom, real-time alerts with reasoning,
-                and Deepvue AI bundled. Currently {COMMUNITY_STATS.rating}★ from {COMMUNITY_STATS.reviewCount} verified Whop reviews.
+                Day, swing and options coverage with a 9 AM ET Zoom every market morning, live options flow and trade ideas.
+                Currently {COMMUNITY_STATS.rating} from {COMMUNITY_STATS.reviewCount} ratings on Whop (checked 8 Dec 2026).
               </p>
             </div>
             <div className="bg-white/[0.02] border border-white/10 rounded-2xl p-6">
@@ -243,9 +243,9 @@ export default function VsPage({ params }) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold px-8 py-4 rounded-xl transition-all text-base no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.4)]"
             >
-              Start the 7-Day Trial · $89.99 after →
+              See the plans on Whop: $89.99 / 28 days →
             </a>
-            <p className="text-white/55 font-mono text-xs mt-4">Full money-back inside week one · cancel anytime</p>
+            <p className="text-white/55 font-mono text-xs mt-4">Or $899 a year · no free trial, no refunds · cancel anytime</p>
           </section>
 
           {otherComparisons.length > 0 && (

@@ -31,7 +31,7 @@ const firaCode = Fira_Code({
 
 export const metadata = {
   title: 'Uncharted Territory | Trading Community Review 2026',
-  description: 'Join traders with daily pre-market Zoom, live alerts from 6 expert traders & nightly workshops. 5.0★ rated on Whop. 7-day guarantee. $89.99/28 days.',
+  description: 'Independent review of Uncharted Territory: the 9 AM ET live Zoom, the traders, both plans ($89.99 every 28 days or $899 a year), no trial or refunds, and all 162 written Whop reviews verbatim.',
   keywords: [
     'Uncharted Territory trading',
     'trading discord community',
@@ -48,31 +48,29 @@ export const metadata = {
     'Uncharted Territory Whop',
   ],
   metadataBase: new URL('https://joinunchartedterritory.com'),
-  authors: [{ name: 'Max Yao', url: 'https://joinunchartedterritory.com' }],
-  creator: 'Max Yao',
   alternates: {
     canonical: './',
   },
   openGraph: {
-    title: 'Uncharted Territory | Trading Community, 5.0★ Rated',
-    description: 'Daily pre-market Zoom, live alerts from 6 expert traders, nightly workshops & Deepvue AI free. members in its active community. 7-day guarantee.',
+    title: 'Uncharted Territory Trading Community: An Independent Review',
+    description: 'The 9 AM ET live Zoom, the traders, both Whop plans and every written member review, verbatim. 4.93 from 200 ratings on Whop (checked 8 Dec 2026).',
     url: './',
     siteName: 'JoinUnchartedTerritory (independent guide)',
-    locale: 'en_US',
+    locale: 'en_GB',
     type: 'website',
     images: [
       {
         url: 'https://joinunchartedterritory.com/icon.avif',
         width: 256,
         height: 256,
-        alt: 'Uncharted Territory, Trading Community with daily pre-market Zoom, live alerts, and expert workshops. 5.0★ on Whop.',
+        alt: 'Uncharted Territory logo'
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Uncharted Territory | Trading Community',
-    description: 'Daily pre-market Zoom, live trade alerts from 6 experts, nightly workshops. members in its active community. 5.0★ on Whop.',
+    description: 'The 9 AM ET live Zoom, both Whop plans and every written member review, verbatim.',
     images: ['https://joinunchartedterritory.com/icon.avif'],
   },
   robots: {
@@ -112,57 +110,14 @@ export default function RootLayout({ children }) {
           '@id': 'https://joinunchartedterritory.com/#subject',
           name: 'Uncharted Territory',
           description: 'Trading community run by Bracco and TSDR, sold on Whop. Subject of this independent review.',
-          sameAs: ['https://whop.com/uncharted-territory/uncharted?a=digitalartlab', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
+          sameAs: ['https://x.com/TSDR_Trading', 'https://x.com/Braczyy'],
         },
-      ],
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: 'What is included in the Uncharted Territory membership?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Your membership includes daily pre-market Zoom sessions (7:30 AM ET, Monday–Friday), real-time trade alerts from 6 expert traders with full reasoning, nightly educational workshops (50+ per month), Sunday weekly market scan (free always), 1 month of Deepvue AI platform access, and the community Discord.' },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is Uncharted Territory legit?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory has been operating since 2022 with an active member base and a 5.0-star rating from 162 verified reviews on Whop. The founders are active traders who trade alongside members daily.' },
-        },
-        {
-          '@type': 'Question',
-          name: 'How much does Uncharted Territory cost?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $89.99 per 28 days with a 7-day money-back guarantee and no long-term contract.' },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is there a free trial for Uncharted Territory?',
-          acceptedAnswer: { '@type': 'Answer', text: 'There is no free trial, but there is a 7-day money-back guarantee, full refund, no questions asked.' },
-        },
-        {
-          '@type': 'Question',
-          name: 'How does Uncharted Territory compare to Warrior Trading?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory at $89.99/28 days offers 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
-        },
-        {
-          '@type': 'Question',
-          name: 'Is Uncharted Territory suitable for beginners?',
-          acceptedAnswer: { '@type': 'Answer', text: "Absolutely. Members range from beginners to experienced traders. One member wrote: 'I learned more in two weeks than in two months on my own.'" },
-        },
-      ],
-    },
-    {
-      '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'JoinUnchartedTerritory', item: 'https://joinunchartedterritory.com' },
       ],
     },
   ]
 
   return (
-    <html lang="en" className={`${bebasNeue.variable} ${dmSans.variable} ${firaCode.variable}`}>
+    <html lang="en-GB" className={`${bebasNeue.variable} ${dmSans.variable} ${firaCode.variable}`}>
       <head>
         <link rel="preconnect" href="https://whop.com" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="//whop.com" />

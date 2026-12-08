@@ -28,7 +28,7 @@ export default function Navigation() {
   }
 
   return (
-    <nav className={`sticky top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? 'py-3 bg-ut-bg/90 backdrop-blur-xl border-b border-white/5' : 'py-5 bg-transparent'}`}>
+    <nav className={`sticky top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? 'py-3 bg-ut-bg/90 backdrop-blur-xl border-b border-white/5' : 'py-5 bg-ut-bg/80 backdrop-blur-md'}`}>
       <div className="max-w-6xl mx-auto px-6">
         <div className="flex items-center justify-between">
           <a href="/" className="group flex items-center gap-3">

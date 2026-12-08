@@ -8,7 +8,7 @@ import { useRevealOnScroll } from '@/hooks/useRevealOnScroll'
 export default function InlineCTA({
   eyebrow = 'Ready to start',
   title = 'See it from the inside.',
-  subtitle = '7-day money-back guarantee · cancel anytime',
+  subtitle = '$89.99 every 28 days or $899 a year · cancel anytime in Whop',
   ctaText = 'Try Uncharted Territory →',
   variant = 'amber', // 'amber' | 'subtle'
 }) {
@@ -39,7 +39,7 @@ export default function InlineCTA({
         <a
           href={AFFILIATE_LINK}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="noopener noreferrer sponsored"
           className={
             isAmber
               ? 'inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold text-sm md:text-base px-7 md:px-8 py-3.5 md:py-4 rounded-xl transition-all whitespace-nowrap no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.5)] hover:scale-[1.02]'
