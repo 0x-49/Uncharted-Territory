@@ -717,7 +717,7 @@ export default function GlossaryPage() {
               { value: 'active', label: 'Active Members' },
               { value: '5.0/5', label: '162 Verified Reviews' },
               { value: '50+', label: 'Live Sessions / Month' },
-              { value: '$79.99', label: 'Per 28 Days' },
+              { value: '$89.99', label: 'Per 28 Days' },
             ].map((stat) => (
               <div key={stat.label} style={{ textAlign: 'center' }}>
                 <div
@@ -800,7 +800,7 @@ export default function GlossaryPage() {
               marginTop: '12px',
             }}
           >
-            $79.99 per 28 days &bull; Cancel anytime &bull; 7-day money-back guarantee
+            $89.99 per 28 days &bull; Cancel anytime &bull; 7-day money-back guarantee
           </p>
         </section>
       </main>

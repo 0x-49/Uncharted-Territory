@@ -87,7 +87,7 @@ function SidebarCTA() {
       </p>
 
       <div className="flex items-baseline gap-1 mb-1">
-        <span className="font-display text-3xl text-white tracking-wide">$79.99</span>
+        <span className="font-display text-3xl text-white tracking-wide">$89.99</span>
         <span className="text-white/40 text-sm">/ 28 days</span>
       </div>
       <p className="text-white/55 text-xs mb-5">7-day money-back guarantee - Cancel anytime</p>
@@ -192,7 +192,7 @@ export default function BlogPostPage({ params }) {
       name: post.author || "Max Yao",
       url: "https://joinunchartedterritory.com",
     },
-    publisher: { "@type": "Organization", name: "Software Automated Ltd" },
+    publisher: { "@type": "Organization", name: "JoinUnchartedTerritory (independent guide)", url: "https://joinunchartedterritory.com/" },
     about: { "@type": "Organization", name: "Uncharted Territory", sameAs: ["https://whop.com/uncharted-territory/uncharted?a=digitalartlab"] },
     mainEntityOfPage: {
       "@type": "WebPage",
@@ -343,7 +343,7 @@ export default function BlogPostPage({ params }) {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
                       </svg>
                     </a>
-                    <p className="text-white/50 text-xs mt-4">$79.99 / 28 days - Cancel anytime - 7-day guarantee</p>
+                    <p className="text-white/50 text-xs mt-4">$89.99 / 28 days - Cancel anytime - 7-day guarantee</p>
                   </div>
                 </div>
               </section>

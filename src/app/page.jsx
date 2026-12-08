@@ -40,7 +40,7 @@ export default function Home() {
           variant="amber"
           eyebrow="Trade alongside the team"
           title="Get the daily 7:30 AM Zoom in your calendar."
-          subtitle="$79.99 / 28 days · cancel anytime via Whop"
+          subtitle="$89.99 / 28 days · cancel anytime via Whop"
           ctaText="Join Uncharted Territory →"
         />
         <Schedule />

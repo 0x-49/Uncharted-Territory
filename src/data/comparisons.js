@@ -21,7 +21,7 @@ export const comparisons = [
       'No bundled charting / AI tooling beyond Warrior Scanner',
     ],
     comparisonTable: [
-      { feature: 'Price',                       uct: '$79.99 / 28 days',                 competitor: '$199+ / month',                  edge: 'uct' },
+      { feature: 'Price',                       uct: '$89.99 / 28 days',                 competitor: '$199+ / month',                  edge: 'uct' },
       { feature: 'Trading styles covered',      uct: 'Day, swing, options',              competitor: 'Day (small-cap momentum)',       edge: 'uct' },
       { feature: 'Number of active traders',    uct: 'Six traders',                      competitor: 'One primary (Ross Cameron)',     edge: 'uct' },
       { feature: 'Live sessions per month',     uct: '50+ workshops + daily Zoom',       competitor: 'Daily chatroom (live)',          edge: 'uct' },
@@ -58,10 +58,10 @@ export const comparisons = [
       'Primary focus is day trading — narrower style coverage',
       'No bundled AI / charting platform comparable to Deepvue AI',
       'Verified-rating signal less quantified than UCT\'s 5.0 / 162 reviews on Whop',
-      'Slightly higher monthly price ($99 vs $79.99)',
+      'Slightly higher monthly price ($99 vs $89.99)',
     ],
     comparisonTable: [
-      { feature: 'Price',                       uct: '$79.99 / 28 days',                 competitor: '$99 / month',                    edge: 'uct' },
+      { feature: 'Price',                       uct: '$89.99 / 28 days',                 competitor: '$99 / month',                    edge: 'uct' },
       { feature: 'Trading styles covered',      uct: 'Day, swing, options',              competitor: 'Day trading (primary focus)',    edge: 'uct' },
       { feature: 'Number of active traders',    uct: 'Six traders',                      competitor: 'Multiple moderators',            edge: 'tie' },
       { feature: 'Live sessions per month',     uct: '50+ workshops + daily Zoom',       competitor: 'Daily chatroom + some workshops', edge: 'uct' },

@@ -159,7 +159,7 @@ export default function Schedule() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </div>
-              <div className="font-display text-black text-3xl tracking-wider mb-1">$79.99</div>
+              <div className="font-display text-black text-3xl tracking-wider mb-1">$89.99</div>
               <div className="font-mono text-xs text-black/60 uppercase tracking-widest mb-2">28 days - Cancel anytime</div>
               <div className="text-sm text-black/70">
                 Full access to all features

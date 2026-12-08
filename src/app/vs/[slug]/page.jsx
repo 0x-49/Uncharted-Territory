@@ -89,7 +89,7 @@ export default function VsPage({ params }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold text-sm px-6 py-3 rounded-xl transition-all no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.4)] hover:scale-[1.02]"
               >
-                Try Uncharted Territory — $79.99 / 28 days →
+                Try Uncharted Territory — $89.99 / 28 days →
               </a>
               <span className="font-mono text-xs text-white/55">7-day money-back · cancel anytime</span>
             </div>
@@ -243,7 +243,7 @@ export default function VsPage({ params }) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold px-8 py-4 rounded-xl transition-all text-base no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.4)]"
             >
-              Start the 7-Day Trial · $79.99 after →
+              Start the 7-Day Trial · $89.99 after →
             </a>
             <p className="text-white/55 font-mono text-xs mt-4">Full money-back inside week one · cancel anytime</p>
           </section>

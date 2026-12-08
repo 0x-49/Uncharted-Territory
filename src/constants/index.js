@@ -21,7 +21,7 @@ export const COMMUNITY_STATS = {
 }
 
 export const PRICING = {
-  price: '$79.99',
+  price: '$89.99',
   period: '28 days',
   cancellation: 'Cancel anytime',
   guarantee: '7-day money-back guarantee',

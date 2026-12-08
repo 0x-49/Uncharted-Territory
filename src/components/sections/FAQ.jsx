@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     question: 'How does Uncharted Territory compare to Warrior Trading or Investors Underground?',
-    answer: 'Warrior Trading costs $199+/month and focuses primarily on momentum day trading. Investors Underground costs $297+/month. Uncharted Territory at $79.99/28 days offers 6 traders across multiple styles (day, swing, options), plus Deepvue AI included free, a $150/month value. It is the most comprehensive package at its price point.',
+    answer: 'Warrior Trading costs $199+/month and focuses primarily on momentum day trading. Investors Underground costs $297+/month. Uncharted Territory at $89.99/28 days offers 6 traders across multiple styles (day, swing, options), plus Deepvue AI included free, a $150/month value. It is the most comprehensive package at its price point.',
   },
   {
     question: 'Do I need experience to join?',
