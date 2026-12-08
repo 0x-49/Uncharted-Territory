@@ -53,6 +53,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.85,
     },
+    {
+      url: 'https://joinunchartedterritory.com/terms',
+      lastModified: new Date('2026-12-08'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
+    {
+      url: 'https://joinunchartedterritory.com/privacy',
+      lastModified: new Date('2026-12-08'),
+      changeFrequency: 'yearly',
+      priority: 0.3,
+    },
     ...blogPages,
   ]
 }
