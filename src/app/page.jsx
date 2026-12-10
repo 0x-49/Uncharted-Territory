@@ -58,7 +58,13 @@ export default function Home() {
         <FAQ />
         <Community />
         <FinalCTA />
-      </main>
+      
+{/* wave-d-interlink: contextual comparison links, in-body only */}
+<section aria-label="Comparison guides" style={{maxWidth:"760px",margin:"0 auto",padding:"48px 24px"}}>
+<h2 style={{fontSize:"clamp(24px,4vw,36px)",lineHeight:1.15,margin:"0 0 18px"}}>Before you choose Uncharted Territory, check these comparisons</h2>
+<p style={{margin:"0 0 14px",lineHeight:1.65}}>If this one is not quite the right shape for you, <a href="https://joinstockhours.com/" style={{textDecoration:"underline",textUnderlineOffset:"3px"}}>Stock Hours, reviewed as a stock trading alternative</a> is the next comparison we would make.</p>
+</section>
+</main>
       <Footer />
     </ErrorBoundary>
   )
