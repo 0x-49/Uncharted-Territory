@@ -1,7 +1,7 @@
 export const posts = [
   {
     slug: 'uncharted-territory-review',
-    title: 'Uncharted Territory Review 2026: Is It Worth $79.99/Month?',
+    title: 'Uncharted Territory Review 2026: Is It Worth $89.99/Month?',
     description: 'An honest, in-depth review of Uncharted Territory trading community. Features, pricing, real member reviews, and how it compares to alternatives.',
     category: 'Review',
     readTime: '8 min read',

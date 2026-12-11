@@ -4,7 +4,7 @@ export const postContent = {
     <div class="quick-verdict">
       <h2>Quick Verdict</h2>
       <p><strong>Uncharted Territory is one of the best-value active trading communities available in 2026.</strong> At $89.99 per 28 days, you get six expert traders across day, swing, and options styles, a daily 7:30 AM pre-market Zoom, 50+ monthly workshops, and a free month of Deepvue AI (a $150 standalone value). Rated 5.0 out of 5 from 162 verified reviews on Whop, with an active member base. If you want structured education delivered live by traders who actually trade, this is worth your serious consideration.</p>
-      <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, $79.99/28 days, 7-day money-back guarantee &rarr;</strong></a></p>
+      <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, $89.99/28 days, 7-day money-back guarantee &rarr;</strong></a></p>
     </div>
 
     <h2>What Is Uncharted Territory?</h2>
@@ -42,7 +42,7 @@ export const postContent = {
 
     <h2>Deepvue AI: What It Is and Why It Matters</h2>
     <p>Every new member gets one free month of Deepvue AI, a dedicated stock research and trading platform that costs $150 per month as a standalone subscription. Deepvue includes an advanced stock scanner, an AI-powered stock rating system, and an AI terminal where traders can ask research questions and get structured answers grounded in market data.</p>
-    <p>For a community priced at $79.99/28 days, getting a $150 tool bundled in is a significant value multiplier. The practical impact: members spend less time digging through noise and more time acting on high-probability setups. UCT traders use Deepvue to surface unusual options flow, identify momentum stocks pre-market, and run scenario analysis on potential swing setups.</p>
+    <p>For a community priced at $89.99/28 days, getting a $150 tool bundled in is a significant value multiplier. The practical impact: members spend less time digging through noise and more time acting on high-probability setups. UCT traders use Deepvue to surface unusual options flow, identify momentum stocks pre-market, and run scenario analysis on potential swing setups.</p>
     <p>If you were already paying for a comparable research tool, UCT's membership effectively becomes free after accounting for what you save on Deepvue.</p>
 
     <h2>Real Member Reviews</h2>
@@ -94,7 +94,7 @@ export const postContent = {
         </tr>
         <tr>
           <td><strong>UCT Membership</strong></td>
-          <td><strong>$79.99/28 days</strong></td>
+          <td><strong>$89.99/28 days</strong></td>
         </tr>
       </tbody>
     </table>
@@ -135,7 +135,7 @@ export const postContent = {
       <tbody>
         <tr>
           <td><strong>Uncharted Territory</strong></td>
-          <td>$79.99/28 days</td>
+          <td>$89.99/28 days</td>
           <td>Day, Swing, Options</td>
           <td>50+/month</td>
           <td>7-day money back</td>
@@ -169,7 +169,7 @@ export const postContent = {
     </table>
 
     <h2>Final Verdict</h2>
-    <p>Uncharted Territory earns its near-perfect rating. The combination of live education at scale, six distinct trading voices, Deepvue AI access, and a community culture that attracts serious traders makes it the clearest recommendation in its price range. At $79.99/28 days with a 7-day money-back guarantee, the cost of not trying it is higher than the cost of joining.</p>
+    <p>Uncharted Territory earns its near-perfect rating. The combination of live education at scale, six distinct trading voices, Deepvue AI access, and a community culture that attracts serious traders makes it the clearest recommendation in its price range. At $89.99/28 days with a 7-day money-back guarantee, the cost of not trying it is higher than the cost of joining.</p>
     <p>If you are serious about improving your trading, whether you are a beginner building foundations or an experienced trader who wants a high-quality peer environment, UCT deserves a serious look.</p>
     <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory today, 7-day money-back guarantee &rarr;</strong></a></p>
 
@@ -194,7 +194,7 @@ export const postContent = {
   'uncharted-territory-vs-warrior-trading': `
     <div class="quick-verdict">
       <h2>TL;DR</h2>
-      <p><strong>Uncharted Territory wins on value, style diversity, and community culture.</strong> At $79.99/28 days vs Warrior Trading's $199+/month, UCT offers more live sessions, six traders across day and swing styles, and a free Deepvue AI subscription ($150 value) included. Warrior Trading has stronger brand recognition and a more structured course curriculum, but costs more than twice as much for day trading only. If you are purely a momentum day trader, Warrior Trading has merit. For everyone else, UCT is the stronger choice.</p>
+      <p><strong>Uncharted Territory wins on value, style diversity, and community culture.</strong> At $89.99/28 days vs Warrior Trading's $199+/month, UCT offers more live sessions, six traders across day and swing styles, and a free Deepvue AI subscription ($150 value) included. Warrior Trading has stronger brand recognition and a more structured course curriculum, but costs more than twice as much for day trading only. If you are purely a momentum day trader, Warrior Trading has merit. For everyone else, UCT is the stronger choice.</p>
     </div>
 
     <h2>About Uncharted Territory</h2>
@@ -217,7 +217,7 @@ export const postContent = {
       <tbody>
         <tr>
           <td>Price</td>
-          <td>$79.99/28 days</td>
+          <td>$89.99/28 days</td>
           <td>$199+/month</td>
         </tr>
         <tr>
@@ -269,7 +269,7 @@ export const postContent = {
     </table>
 
     <h2>Deep Dive: Price and Value</h2>
-    <p>The price gap is significant. Warrior Trading at $199+/month is more than twice the cost of UCT at $79.99/28 days. When you factor in that UCT includes a free month of Deepvue AI ($150 standalone value), the effective cost comparison becomes even more lopsided. In month one, UCT's all-in value, membership plus Deepvue, exceeds $230 in comparable standalone costs, at a fraction of Warrior Trading's price.</p>
+    <p>The price gap is significant. Warrior Trading at $199+/month is more than twice the cost of UCT at $89.99/28 days. When you factor in that UCT includes a free month of Deepvue AI ($150 standalone value), the effective cost comparison becomes even more lopsided. In month one, UCT's all-in value, membership plus Deepvue, exceeds $230 in comparable standalone costs, at a fraction of Warrior Trading's price.</p>
     <p>Warrior Trading does include its proprietary Warrior Scanner in the membership, which has value, but Deepvue AI is a more comprehensive research platform with AI-powered stock ratings, an AI terminal for research queries, and a scanner that many active traders find superior to traditional screeners.</p>
 
     <h2>Deep Dive: Trading Styles and Coverage</h2>
@@ -308,7 +308,7 @@ export const postContent = {
     <h2>Verdict</h2>
     <p>For the vast majority of traders, including beginners and those who have been at it for years, Uncharted Territory offers superior value at a significantly lower price. Six traders, multiple styles, 50+ monthly workshops, Deepvue AI free, and a 5.0/5 verified rating make the choice clear.</p>
     <p>Warrior Trading has a legitimate place in the ecosystem, particularly for its structured course content. But at more than twice the price for a narrower style focus, it is hard to recommend it over UCT unless you are specifically committed to small-cap day trading and want a curated course library over live education.</p>
-    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, $79.99/28 days with a 7-day money-back guarantee &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, $89.99/28 days with a 7-day money-back guarantee &rarr;</strong></a></p>
   `,
 
   'best-trading-discord-communities-2026': `
@@ -319,7 +319,7 @@ export const postContent = {
     <h2>The Ranked List</h2>
 
     <h3>#1, Uncharted Territory</h3>
-    <p><strong>Price:</strong> $79.99/28 days | <strong>Styles:</strong> Day, Swing, Options | <strong>Rating:</strong> 5.0/5 (162 reviews)</p>
+    <p><strong>Price:</strong> $89.99/28 days | <strong>Styles:</strong> Day, Swing, Options | <strong>Rating:</strong> 5.0/5 (162 reviews)</p>
     <p>Uncharted Territory is the clearest top recommendation for 2026. Founded in 2022 by day trader Bracco and swing trader TSDR, UCT now serves members of our active community across all experience levels. The community runs a daily 7:30 AM ET pre-market Zoom, 50+ nightly workshops per month, and real-time alerts from six traders who each explain their thesis in full.</p>
     <p>The Deepvue AI inclusion, a $150/month platform available free for the first month, makes UCT the highest value-per-dollar community in this list by a meaningful margin. The 5.0/5 rating from 162 verified Whop reviews is the best verified rating of any community on this list.</p>
     <blockquote>
@@ -338,7 +338,7 @@ export const postContent = {
     <h3>#3, Warrior Trading</h3>
     <p><strong>Price:</strong> $199+/month | <strong>Styles:</strong> Day (small-cap momentum) | <strong>Guarantee:</strong> Varies</p>
     <p>Warrior Trading built its name on Ross Cameron's documented trading performance and a tightly produced course library. For traders specifically focused on small-cap momentum day trading, the content is relevant and well-structured. The platform is polished and the course library is extensive.</p>
-    <p>At $199+/month for a single trading style, it becomes hard to justify against UCT's $79.99/28 days for multi-style coverage plus Deepvue AI. Warrior Trading makes sense for traders who specifically want structured, self-paced course content over live community education.</p>
+    <p>At $199+/month for a single trading style, it becomes hard to justify against UCT's $89.99/28 days for multi-style coverage plus Deepvue AI. Warrior Trading makes sense for traders who specifically want structured, self-paced course content over live community education.</p>
 
     <h3>#4, Bear Bull Traders</h3>
     <p><strong>Price:</strong> $99/month | <strong>Styles:</strong> Day trading focus | <strong>Guarantee:</strong> Limited</p>
@@ -365,7 +365,7 @@ export const postContent = {
       <tbody>
         <tr>
           <td><strong>Uncharted Territory</strong></td>
-          <td>$79.99/28 days</td>
+          <td>$89.99/28 days</td>
           <td>Day, Swing, Options</td>
           <td>50+</td>
           <td>7-day money back</td>
@@ -411,7 +411,7 @@ export const postContent = {
     <ul>
       <li><strong>What style do I trade or want to learn?</strong> If you want multi-style coverage, only UCT genuinely delivers across day, swing, and options from a single membership.</li>
       <li><strong>How much time can I dedicate each day?</strong> Day trading communities require active morning presence. Swing trading communities are more compatible with a job or busy schedule.</li>
-      <li><strong>What is my budget?</strong> At $79.99/28 days, UCT is the most affordable premium option that does not sacrifice quality.</li>
+      <li><strong>What is my budget?</strong> At $89.99/28 days, UCT is the most affordable premium option that does not sacrifice quality.</li>
       <li><strong>Do I want education or signals?</strong> Avoid any community that promises signals without explanation. Communities that teach you why are the ones that create lasting improvement.</li>
       <li><strong>Is there a guarantee?</strong> Always look for a money-back guarantee. UCT's 7-day guarantee is one of the most straightforward in the space.</li>
     </ul>
@@ -677,7 +677,7 @@ export const postContent = {
 
     <h2>How Uncharted Territory Covers Both Styles</h2>
     <p>UCT's founding structure, Bracco as the day trader, TSDR as the swing trader, was deliberately built to serve both styles within one community. The 7:30 AM Zoom covers pre-market setups for intraday plays alongside swing candidates that TSDR has been tracking for days or weeks. Members can follow both traders simultaneously and observe how professionals in each style approach the same market environment differently.</p>
-    <p>This dual coverage is unusual and genuinely valuable. At most trading communities, you choose a style and that is all you get. At UCT, you get six traders across multiple styles for $79.99/28 days, which means the membership becomes a legitimate education whether you are a day trader, swing trader, or building competence in both.</p>
+    <p>This dual coverage is unusual and genuinely valuable. At most trading communities, you choose a style and that is all you get. At UCT, you get six traders across multiple styles for $89.99/28 days, which means the membership becomes a legitimate education whether you are a day trader, swing trader, or building competence in both.</p>
     <blockquote>
       <p>"You'll learn more in this room in a few days than you will in a year in 99% of other trading rooms."</p>
     </blockquote>
@@ -749,11 +749,11 @@ export const postContent = {
         <tr>
           <td>UCT Membership (all other features)</td>
           <td>, </td>
-          <td>$79.99/28 days</td>
+          <td>$89.99/28 days</td>
         </tr>
       </tbody>
     </table>
-    <p>In month one, you get both the UCT community and Deepvue AI for $79.99. The effective cost of the UCT community itself, after accounting for the $150 Deepvue value, is negative. This is one of the most straightforward value propositions in trading community pricing.</p>
+    <p>In month one, you get both the UCT community and Deepvue AI for $89.99. The effective cost of the UCT community itself, after accounting for the $150 Deepvue value, is negative. This is one of the most straightforward value propositions in trading community pricing.</p>
 
     <h2>Getting Started</h2>
     <p>When you join Uncharted Territory through the link below, Deepvue AI access is provided as part of your onboarding. There is no separate sign-up process required, and you do not need to provide additional payment information for the free month. The UCT team walks new members through setup in the onboarding materials.</p>
@@ -971,7 +971,7 @@ export const postContent = {
   'uncharted-territory-vs-bear-bull-traders': `
     <div class="quick-verdict">
       <h2>TL;DR</h2>
-      <p><strong>Uncharted Territory wins on value, style coverage, and live session volume.</strong> Bear Bull Traders at $99/month is a credible, education-focused day trading community. UCT at $79.99/28 days covers more styles (day, swing, options), runs more sessions per month (50+), includes Deepvue AI free, and carries a better verified rating (5.0/5 from 162 reviews vs. Bear Bull's generally positive but less quantified ratings). For most traders, UCT is the stronger choice at a lower effective price.</p>
+      <p><strong>Uncharted Territory wins on value, style coverage, and live session volume.</strong> Bear Bull Traders at $99/month is a credible, education-focused day trading community. UCT at $89.99/28 days covers more styles (day, swing, options), runs more sessions per month (50+), includes Deepvue AI free, and carries a better verified rating (5.0/5 from 162 reviews vs. Bear Bull's generally positive but less quantified ratings). For most traders, UCT is the stronger choice at a lower effective price.</p>
     </div>
 
     <h2>About Uncharted Territory</h2>
@@ -993,7 +993,7 @@ export const postContent = {
       <tbody>
         <tr>
           <td>Price</td>
-          <td>$79.99/28 days</td>
+          <td>$89.99/28 days</td>
           <td>$99/month</td>
         </tr>
         <tr>
@@ -1045,7 +1045,7 @@ export const postContent = {
     </table>
 
     <h2>Deep Dive: Price and Value</h2>
-    <p>At first glance, $99/month vs $79.99/28 days looks close. But UCT's 28-day billing cycle means you are getting a slightly different comparison than the monthly number suggests. The key value differentiator is Deepvue AI: a $150/month platform included free for month one. In month one, UCT delivers more than $230 in combined value at $89.99, Bear Bull Traders at $99 delivers its course library and chat room at face value.</p>
+    <p>At first glance, $99/month vs $89.99/28 days looks close. But UCT's 28-day billing cycle means you are getting a slightly different comparison than the monthly number suggests. The key value differentiator is Deepvue AI: a $150/month platform included free for month one. In month one, UCT delivers more than $230 in combined value at $89.99, Bear Bull Traders at $99 delivers its course library and chat room at face value.</p>
     <p>UCT's per-month-equivalent cost is also effectively lower when you account for the 28-day cycle (13 billing periods per year vs. 12 for a monthly subscription), making the annualized cost slightly higher for UCT, but the value delivered per period significantly exceeds Bear Bull Traders when Deepvue AI is factored in.</p>
 
     <h2>Deep Dive: Style Coverage</h2>

@@ -57,7 +57,7 @@ export default function FinalCTA() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            $79.99/28 days
+            $89.99/28 days
           </span>
           <span className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center">
