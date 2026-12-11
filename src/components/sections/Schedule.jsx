@@ -103,7 +103,7 @@ export default function Schedule() {
               </div>
               <div className="p-4">
                 <div className="font-mono text-xs text-ut-amber uppercase tracking-widest mb-1">Inside the room</div>
-                <div className="text-white/80 text-sm leading-relaxed">Live trade alerts include entry, stop, target and the full reason behind the trade — every call is a teaching moment, not a blind signal.</div>
+                <div className="text-white/80 text-sm leading-relaxed">Live trade alerts include entry, stop, target and the full reason behind the trade every call is a teaching moment, not a blind signal.</div>
                 <div className="flex items-center gap-2 mt-3">
                   <span className="px-2 py-1 bg-emerald-500/20 text-emerald-400 text-xs rounded">Verified Reasoning</span>
                   <span className="text-xs text-white/70">Posted live in Discord</span>
@@ -148,7 +148,7 @@ export default function Schedule() {
             </div>
 
             <a
-              href="https://whop.com/uncharted/uncharted?a=digitalartlab"
+              href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
               target="_blank"
               rel="noopener noreferrer"
               className="block bg-gradient-to-r from-ut-amber to-ut-amberd rounded-xl p-5 hover:shadow-[0_0_30px_rgba(245,158,11,0.3)] transition-all group"
@@ -159,7 +159,7 @@ export default function Schedule() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </div>
-              <div className="font-display text-black text-3xl tracking-wider mb-1">$79.99</div>
+              <div className="font-display text-black text-3xl tracking-wider mb-1">$89.99</div>
               <div className="font-mono text-xs text-black/60 uppercase tracking-widest mb-2">28 days - Cancel anytime</div>
               <div className="text-sm text-black/70">
                 Full access to all features

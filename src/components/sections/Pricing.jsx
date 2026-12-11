@@ -32,7 +32,7 @@ export default function Pricing() {
             </div>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-2">
               <div className="text-white/55 line-through text-lg">$499/month</div>
-              <div className="font-display text-white text-5xl text-amber-grad">$79.99</div>
+              <div className="font-display text-white text-5xl text-amber-grad">$89.99</div>
             </div>
             <div className="font-mono text-xs text-white/55">per 28 days - Cancel anytime</div>
           </div>
@@ -88,7 +88,7 @@ export default function Pricing() {
             rel="noopener noreferrer"
             className="block w-full py-4 rounded-xl bg-ut-amber text-black font-bold text-center hover:bg-ut-ambers transition-colors hover:shadow-[0_0_30px_rgba(245,158,11,0.4)]"
           >
-            Start Your Journey - $79.99 / 28 days
+            Start Your Journey - $89.99 / 28 days
           </a>
           <div className="flex flex-wrap items-center justify-center gap-4 mt-4">
             <div className="flex items-center gap-1.5">

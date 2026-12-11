@@ -3,8 +3,8 @@ export const postContent = {
   'uncharted-territory-review': `
     <div class="quick-verdict">
       <h2>Quick Verdict</h2>
-      <p><strong>Uncharted Territory is one of the best-value active trading communities available in 2026.</strong> At $79.99 per 28 days, you get six expert traders across day, swing, and options styles, a daily 7:30 AM pre-market Zoom, 50+ monthly workshops, and a free month of Deepvue AI (a $150 standalone value). Rated 5.0 out of 5 from 162 verified reviews on Whop, with an active member base. If you want structured education delivered live by traders who actually trade, this is worth your serious consideration.</p>
-      <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, $79.99/28 days, 7-day money-back guarantee &rarr;</strong></a></p>
+      <p><strong>Uncharted Territory is one of the best-value active trading communities available in 2026.</strong> At $89.99 per 28 days, you get six expert traders across day, swing, and options styles, a daily 7:30 AM pre-market Zoom, 50+ monthly workshops, and a free month of Deepvue AI (a $150 standalone value). Rated 5.0 out of 5 from 162 verified reviews on Whop, with an active member base. If you want structured education delivered live by traders who actually trade, this is worth your serious consideration.</p>
+      <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, $79.99/28 days, 7-day money-back guarantee &rarr;</strong></a></p>
     </div>
 
     <h2>What Is Uncharted Territory?</h2>
@@ -171,7 +171,7 @@ export const postContent = {
     <h2>Final Verdict</h2>
     <p>Uncharted Territory earns its near-perfect rating. The combination of live education at scale, six distinct trading voices, Deepvue AI access, and a community culture that attracts serious traders makes it the clearest recommendation in its price range. At $79.99/28 days with a 7-day money-back guarantee, the cost of not trying it is higher than the cost of joining.</p>
     <p>If you are serious about improving your trading, whether you are a beginner building foundations or an experienced trader who wants a high-quality peer environment, UCT deserves a serious look.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory today, 7-day money-back guarantee &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory today, 7-day money-back guarantee &rarr;</strong></a></p>
 
     <h2>Frequently Asked Questions</h2>
 
@@ -308,7 +308,7 @@ export const postContent = {
     <h2>Verdict</h2>
     <p>For the vast majority of traders, including beginners and those who have been at it for years, Uncharted Territory offers superior value at a significantly lower price. Six traders, multiple styles, 50+ monthly workshops, Deepvue AI free, and a 5.0/5 verified rating make the choice clear.</p>
     <p>Warrior Trading has a legitimate place in the ecosystem, particularly for its structured course content. But at more than twice the price for a narrower style focus, it is hard to recommend it over UCT unless you are specifically committed to small-cap day trading and want a curated course library over live education.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, $79.99/28 days with a 7-day money-back guarantee &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, $79.99/28 days with a 7-day money-back guarantee &rarr;</strong></a></p>
   `,
 
   'best-trading-discord-communities-2026': `
@@ -328,7 +328,7 @@ export const postContent = {
     <blockquote>
       <p>"Best trading group I have ever been to."</p>
     </blockquote>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory &rarr;</strong></a></p>
 
     <h3>#2, Investors Underground</h3>
     <p><strong>Price:</strong> $297+/month | <strong>Styles:</strong> Day, Swing | <strong>Guarantee:</strong> Not standard</p>
@@ -418,8 +418,8 @@ export const postContent = {
 
     <h2>Conclusion</h2>
     <p>The trading community landscape in 2026 has matured significantly. The days of anonymous Discord servers selling pump-and-dump alerts are increasingly replaced by legitimate communities run by real traders with verifiable track records. The communities on this list represent the best of what is available, with Uncharted Territory leading the pack on value, content volume, and verified member satisfaction.</p>
-    <p>If you are serious about your trading development, the right community is not a cost, it is an investment. The question is whether to spend $79.99 for UCT's level of access and education, or continue losing more than that each month by trading without structure or support.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, 7-day money-back guarantee, cancel anytime &rarr;</strong></a></p>
+    <p>If you are serious about your trading development, the right community is not a cost, it is an investment. The question is whether to spend $89.99 for UCT's level of access and education, or continue losing more than that each month by trading without structure or support.</p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, 7-day money-back guarantee, cancel anytime &rarr;</strong></a></p>
   `,
 
   'what-is-pre-market-trading': `
@@ -512,8 +512,8 @@ export const postContent = {
 
     <h2>Ready to Level Up Your Pre-Market Prep?</h2>
     <p>The most effective shortcut to a professional pre-market routine is watching professionals do it live, every day. Uncharted Territory's 7:30 AM Zoom gives you exactly that, five days a week, with six traders who explain every decision they make.</p>
-    <p>At $79.99 per 28 days with a 7-day money-back guarantee, the cost of missing a single good trade setup you would have caught with proper pre-market prep likely exceeds the membership fee.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and get daily professional pre-market prep &rarr;</strong></a></p>
+    <p>At $89.99 per 28 days with a 7-day money-back guarantee, the cost of missing a single good trade setup you would have caught with proper pre-market prep likely exceeds the membership fee.</p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and get daily professional pre-market prep &rarr;</strong></a></p>
   `,
 
   'are-trading-discords-worth-it': `
@@ -552,7 +552,7 @@ export const postContent = {
     <h3>4. Losses Are Discussed Openly</h3>
     <p>If you scroll back through a community's trading history and see only winners, run. Every real trader has losing days, losing weeks. A community where losses are analyzed without shame is one where you can actually learn.</p>
     <h3>5. The Math Works</h3>
-    <p>A good trading community should help you make better decisions worth more than the membership fee. At $79.99 for 28 days, the price of Uncharted Territory, avoiding even one bad trade per month that better education would have prevented justifies the entire cost.</p>
+    <p>A good trading community should help you make better decisions worth more than the membership fee. At $89.99 for 28 days, the price of Uncharted Territory, avoiding even one bad trade per month that better education would have prevented justifies the entire cost.</p>
 
     <h2>What You Actually Learn in a Quality Community</h2>
     <p>The specific skills that transfer from a high-quality trading community are not the ones you might expect. You do not just learn "how to pick stocks." You learn:</p>
@@ -575,7 +575,7 @@ export const postContent = {
     <h2>Our Recommendation</h2>
     <p>If you are an active or aspiring active trader who wants structured daily guidance, live expert observation, and a community of serious traders, <strong>Uncharted Territory is our top recommendation</strong>.</p>
     <p>Founded in 2022, rated 5.0/5 from 162 verified Whop reviews, with six active traders across day, swing, and options, and a free month of Deepvue AI ($150 value) bundled in, it passes every test we described above with room to spare.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, 7-day money-back guarantee, cancel anytime &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Try Uncharted Territory, 7-day money-back guarantee, cancel anytime &rarr;</strong></a></p>
   `,
 
   'day-trading-vs-swing-trading': `
@@ -681,7 +681,7 @@ export const postContent = {
     <blockquote>
       <p>"You'll learn more in this room in a few days than you will in a year in 99% of other trading rooms."</p>
     </blockquote>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, learn both day and swing trading from six active traders &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, learn both day and swing trading from six active traders &rarr;</strong></a></p>
   `,
 
   'what-is-deepvue-ai': `
@@ -758,7 +758,7 @@ export const postContent = {
     <h2>Getting Started</h2>
     <p>When you join Uncharted Territory through the link below, Deepvue AI access is provided as part of your onboarding. There is no separate sign-up process required, and you do not need to provide additional payment information for the free month. The UCT team walks new members through setup in the onboarding materials.</p>
     <p>After the free month, you can decide whether to continue Deepvue as a standalone subscription ($150/month) based on how deeply it has integrated into your trading workflow. Many UCT members find that by the end of month one, Deepvue has become a non-negotiable part of their daily routine.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and get your first month of Deepvue AI free &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and get your first month of Deepvue AI free &rarr;</strong></a></p>
   `,
 
   'trading-risk-management-guide': `
@@ -854,7 +854,7 @@ export const postContent = {
     <h2>Ready to Trade with Professional-Grade Risk Discipline?</h2>
     <p>Risk management principles are simple to understand but genuinely difficult to execute consistently under the psychological pressure of real money moving. The fastest path to internalizing these habits is observing and being accountable within a community of traders who practice them daily.</p>
     <p>Uncharted Territory's structure, daily live Zoom, real-time alerts with full reasoning, and nightly educational workshops, creates an environment where risk management is not an abstraction but a daily observable practice.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and trade with disciplined, professional-grade risk management daily &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and trade with disciplined, professional-grade risk management daily &rarr;</strong></a></p>
   `,
 
   'how-to-choose-a-trading-community': `
@@ -965,7 +965,7 @@ export const postContent = {
       <p>"I joined UCT in September 2025 as someone relatively new to trading, and it's been one of the best decisions I've made on my journey so far. UCT stood out for its transparency, professionalism, and the genuine willingness of experienced traders to share."</p>
     </blockquote>
     <p>The transparency that member cited is exactly what the seven-point framework is designed to identify. It is not an accident, it is the result of building a community where the founders are genuinely invested in member outcomes rather than just subscription revenue.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, the community that passes every test &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, the community that passes every test &rarr;</strong></a></p>
   `,
 
   'uncharted-territory-vs-bear-bull-traders': `
@@ -1045,7 +1045,7 @@ export const postContent = {
     </table>
 
     <h2>Deep Dive: Price and Value</h2>
-    <p>At first glance, $99/month vs $79.99/28 days looks close. But UCT's 28-day billing cycle means you are getting a slightly different comparison than the monthly number suggests. The key value differentiator is Deepvue AI: a $150/month platform included free for month one. In month one, UCT delivers more than $230 in combined value at $79.99, Bear Bull Traders at $99 delivers its course library and chat room at face value.</p>
+    <p>At first glance, $99/month vs $79.99/28 days looks close. But UCT's 28-day billing cycle means you are getting a slightly different comparison than the monthly number suggests. The key value differentiator is Deepvue AI: a $150/month platform included free for month one. In month one, UCT delivers more than $230 in combined value at $89.99, Bear Bull Traders at $99 delivers its course library and chat room at face value.</p>
     <p>UCT's per-month-equivalent cost is also effectively lower when you account for the 28-day cycle (13 billing periods per year vs. 12 for a monthly subscription), making the annualized cost slightly higher for UCT, but the value delivered per period significantly exceeds Bear Bull Traders when Deepvue AI is factored in.</p>
 
     <h2>Deep Dive: Style Coverage</h2>
@@ -1086,7 +1086,7 @@ export const postContent = {
     <h2>Verdict</h2>
     <p>Bear Bull Traders is a legitimate, well-run community that has served day traders well since 2015. It is not a bad choice. But for most traders evaluating both options in 2026, Uncharted Territory offers more, more styles, more live sessions, more tools, and a stronger verified track record, at a lower price point.</p>
     <p>The 7-day money-back guarantee on UCT means the decision is easy to verify yourself with zero financial risk. Try it, attend a week of Zooms, participate in the Discord, and decide with firsthand experience rather than reading alone.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, 7-day money-back guarantee &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory, 7-day money-back guarantee &rarr;</strong></a></p>
   `,
 
   'trading-psychology-for-beginners': `
@@ -1138,7 +1138,7 @@ export const postContent = {
       <p>"You'll learn more in this room in a few days than you will in a year in 99% of other trading rooms."</p>
     </blockquote>
     <p>The accelerated learning referenced in that quote is largely psychological. When you observe a professional trade without FOMO, hold stops without wavering, and walk away from a bad session without revenge trading, and do so five days a week, the behavioral patterns begin to imprint in ways that self-directed study simply cannot match.</p>
-    <p><a href="https://whop.com/uncharted/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and build your psychological edge alongside expert traders &rarr;</strong></a></p>
+    <p><a href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" target="_blank" rel="noopener noreferrer"><strong>Join Uncharted Territory and build your psychological edge alongside expert traders &rarr;</strong></a></p>
   `,
 
 }

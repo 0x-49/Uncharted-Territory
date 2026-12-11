@@ -24,7 +24,7 @@ export default function PainSection() {
 
             <p className="text-white/70 text-base leading-relaxed mb-8 max-w-md">
               Most traders bounce between YouTube videos, Reddit threads, and Telegram groups that send random signals.
-              None of it builds a real edge. Uncharted Territory is different — structured, educational,
+              None of it builds a real edge. Uncharted Territory is different structured, educational,
               and run by real traders who show their work every day.
             </p>
 

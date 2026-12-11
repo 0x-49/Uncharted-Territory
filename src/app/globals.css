@@ -70,7 +70,7 @@ body::after {
   transform: translateY(-2px);
 }
 
-/* Reveals default to visible — only hidden when JS marks them with .reveal-init */
+/* Reveals default to visible only hidden when JS marks them with .reveal-init */
 .reveal { transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
 .reveal-init.reveal { opacity: 0; transform: translateY(30px); }
 .reveal.visible { opacity: 1; transform: translateY(0); }
@@ -337,4 +337,4 @@ html {
   margin: 2rem 0;
 }
 
-/* No reveal fallback needed — content is visible by default; JS opts in to hide-then-reveal */
+/* No reveal fallback needed content is visible by default; JS opts in to hide-then-reveal */

@@ -22,13 +22,13 @@ export function generateMetadata({ params }) {
       url,
       title: cmp.metaTitle,
       description: cmp.metaDescription,
-      images: ['https://joinunchartedterritory.com/og-image.png'],
+      images: ['https://joinunchartedterritory.com/icon.avif'],
     },
     twitter: {
       card: 'summary_large_image',
       title: cmp.metaTitle,
       description: cmp.metaDescription,
-      images: ['https://joinunchartedterritory.com/og-image.png'],
+      images: ['https://joinunchartedterritory.com/icon.avif'],
     },
   }
 }
@@ -89,7 +89,7 @@ export default function VsPage({ params }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold text-sm px-6 py-3 rounded-xl transition-all no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.4)] hover:scale-[1.02]"
               >
-                Try Uncharted Territory — $79.99 / 28 days →
+                Try Uncharted Territory, $89.99 / 28 days →
               </a>
               <span className="font-mono text-xs text-white/55">7-day money-back · cancel anytime</span>
             </div>
@@ -123,7 +123,7 @@ export default function VsPage({ params }) {
 
           <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
             <div className="bg-white/[0.02] border border-emerald-500/15 rounded-2xl p-6">
-              <h3 className="font-display text-base text-emerald-400 uppercase tracking-widest mb-4">{cmp.competitorName} — Strengths</h3>
+              <h3 className="font-display text-base text-emerald-400 uppercase tracking-widest mb-4">{cmp.competitorName} Strengths</h3>
               <ul className="space-y-2 list-none">
                 {cmp.competitorStrengths.map((s) => (
                   <li key={s} className="text-white/70 text-sm leading-relaxed flex gap-2">
@@ -133,7 +133,7 @@ export default function VsPage({ params }) {
               </ul>
             </div>
             <div className="bg-white/[0.02] border border-rose-500/15 rounded-2xl p-6">
-              <h3 className="font-display text-base text-rose-400 uppercase tracking-widest mb-4">{cmp.competitorName} — Trade-offs</h3>
+              <h3 className="font-display text-base text-rose-400 uppercase tracking-widest mb-4">{cmp.competitorName} Trade-offs</h3>
               <ul className="space-y-2 list-none">
                 {cmp.competitorWeaknesses.map((s) => (
                   <li key={s} className="text-white/70 text-sm leading-relaxed flex gap-2">
@@ -144,11 +144,11 @@ export default function VsPage({ params }) {
             </div>
           </section>
 
-          {/* Mid-page CTA — captures readers who are convinced after seeing strengths/trade-offs, before the long table. */}
+          {/* Mid-page CTA captures readers who are convinced after seeing strengths/trade-offs, before the long table. */}
           <section className="mb-14 py-7 px-6 md:px-8 rounded-2xl border border-ut-amber/20 bg-gradient-to-r from-ut-amber/[0.06] via-transparent to-ut-amber/[0.06] flex flex-col md:flex-row items-center justify-between gap-4">
             <div className="text-center md:text-left">
               <div className="font-mono text-xs text-ut-amber uppercase tracking-widest mb-1">Already convinced?</div>
-              <div className="font-display text-lg md:text-xl text-white tracking-wide">Skip the comparison — try it for 7 days.</div>
+              <div className="font-display text-lg md:text-xl text-white tracking-wide">Skip the comparison try it for 7 days.</div>
             </div>
             <a
               href={AFFILIATE_LINK}
@@ -243,7 +243,7 @@ export default function VsPage({ params }) {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-ut-amber hover:bg-ut-ambers text-black font-bold px-8 py-4 rounded-xl transition-all text-base no-underline hover:shadow-[0_0_30px_rgba(245,158,11,0.4)]"
             >
-              Start the 7-Day Trial · $79.99 after →
+              Start the 7-Day Trial · $89.99 after →
             </a>
             <p className="text-white/55 font-mono text-xs mt-4">Full money-back inside week one · cancel anytime</p>
           </section>

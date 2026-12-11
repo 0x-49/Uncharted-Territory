@@ -4,7 +4,7 @@ import { useRevealOnScroll } from '@/hooks/useRevealOnScroll'
 
 // Compact, banded mid-funnel CTA. Placed BETWEEN large sections so the
 // reader can convert without scrolling all the way to the FinalCTA.
-// Each instance gets its own copy via props — never reuse identical text.
+// Each instance gets its own copy via props never reuse identical text.
 export default function InlineCTA({
   eyebrow = 'Ready to start',
   title = 'See it from the inside.',
@@ -24,7 +24,7 @@ export default function InlineCTA({
           : 'relative my-2 py-12 md:py-16 border-y border-white/10 bg-white/[0.04]'
       }
     >
-      {/* Left amber rail — subtle conversion-cue marker that the band is a CTA, not a section */}
+      {/* Left amber rail subtle conversion-cue marker that the band is a CTA, not a section */}
       <span aria-hidden="true" className={`absolute left-0 top-0 bottom-0 w-1 ${isAmber ? 'bg-ut-amber' : 'bg-ut-amber/50'}`} />
       <div className="max-w-5xl mx-auto px-6 md:px-8 reveal flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="text-center md:text-left">

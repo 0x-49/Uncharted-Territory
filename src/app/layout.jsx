@@ -29,8 +29,8 @@ const firaCode = Fira_Code({
 })
 
 export const metadata = {
-  title: 'Uncharted Territory | Trading Community Review 2026',
-  description: 'Join traders with daily pre-market Zoom, live alerts from 6 expert traders & nightly workshops. 5.0★ rated on Whop. 7-day guarantee. $79.99/28 days.',
+  title: "Uncharted Territory Review: Live Trading Room",
+  description: "Independent Uncharted Territory review: the live trading room at $89.99 per 28 days on Whop, session fit, and who should pause before joining.",
   keywords: [
     'Uncharted Territory trading',
     'trading discord community',
@@ -54,15 +54,15 @@ export const metadata = {
     canonical: './',
   },
   openGraph: {
-    title: 'Uncharted Territory | Trading Community, 5.0★ Rated',
-    description: 'Daily pre-market Zoom, live alerts from 6 expert traders, nightly workshops & Deepvue AI free. members in its active community. 7-day guarantee.',
+    title: "Uncharted Territory Review: Live Trading Room",
+    description: "Independent Uncharted Territory review: the live trading room at $89.99 per 28 days on Whop, session fit, and who should pause before joining.",
     url: './',
     siteName: 'JoinUnchartedTerritory (independent guide)',
-    locale: 'en_US',
+    locale: 'en_GB',
     type: 'website',
     images: [
       {
-        url: 'https://joinunchartedterritory.com/og-image.png',
+        url: '/icon.avif',
         width: 1200,
         height: 630,
         alt: 'Uncharted Territory, Trading Community with daily pre-market Zoom, live alerts, and expert workshops. 5.0★ on Whop.',
@@ -71,9 +71,9 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Uncharted Territory | Trading Community',
-    description: 'Daily pre-market Zoom, live trade alerts from 6 experts, nightly workshops. members in its active community. 5.0★ on Whop.',
-    images: ['https://joinunchartedterritory.com/og-image.png'],
+    title: "Uncharted Territory Review: Live Trading Room",
+    description: "Independent Uncharted Territory review: the live trading room at $89.99 per 28 days on Whop, session fit, and who should pause before joining.",
+    images: ['/icon.avif'],
   },
   robots: {
     index: true,
@@ -112,7 +112,7 @@ export default function RootLayout({ children }) {
           '@id': 'https://joinunchartedterritory.com/#subject',
           name: 'Uncharted Territory',
           description: 'Trading community run by Bracco and TSDR, sold on Whop. Subject of this independent review.',
-          sameAs: ['https://whop.com/uncharted/?a=digitalartlab', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
+          sameAs: ['https://whop.com/uncharted-territory/uncharted?a=digitalartlab', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
         },
       ],
     },
@@ -133,7 +133,7 @@ export default function RootLayout({ children }) {
         {
           '@type': 'Question',
           name: 'How much does Uncharted Territory cost?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $79.99 per 28 days with a 7-day money-back guarantee and no long-term contract.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $89.99 per 28 days with a 7-day money-back guarantee and no long-term contract.' },
         },
         {
           '@type': 'Question',
@@ -143,7 +143,7 @@ export default function RootLayout({ children }) {
         {
           '@type': 'Question',
           name: 'How does Uncharted Territory compare to Warrior Trading?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory at $79.99/28 days offers 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory at $89.99/28 days offers 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
         },
         {
           '@type': 'Question',
@@ -162,9 +162,9 @@ export default function RootLayout({ children }) {
   ]
 
   return (
-    <html lang="en" className={`${bebasNeue.variable} ${dmSans.variable} ${firaCode.variable}`}>
+    <html lang="en-GB" className={`${bebasNeue.variable} ${dmSans.variable} ${firaCode.variable}`}>
       <head>
-        <link rel="preconnect" href="https://whop.com" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="//whop.com" />
         <link rel="dns-prefetch" href="//fonts.googleapis.com" />
         <link rel="manifest" href="/site.webmanifest" />
@@ -177,10 +177,6 @@ export default function RootLayout({ children }) {
         ))}
       </head>
       <body>
-        <div style={{ position: 'relative', zIndex: 60, background: '#111318', borderBottom: '1px solid rgba(245,158,11,0.2)', padding: '8px 16px', textAlign: 'center', fontSize: '12px', color: 'rgba(255,255,255,0.75)' }}>
-          Independent guide, not run by or affiliated with Uncharted Territory. Links to Whop are affiliate links: we may earn a commission at no extra cost to you.{' '}
-          <a href="/#disclosure" style={{ color: '#f59e0b', textDecoration: 'underline' }}>How this works</a>
-        </div>
         {children}
         {GA_ID && GA_ID !== 'G-XXXXXXXXXX' && (
           <>
@@ -200,7 +196,11 @@ export default function RootLayout({ children }) {
             </Script>
           </>
         )}
-      </body>
+      <footer style={{ borderTop: '1px solid #333', padding: '24px 20px', textAlign: 'center', fontSize: 13 }}>
+<p><a href="/privacy">Privacy policy</a>{' · '}<a href="/terms">Terms</a></p>
+<p>Affiliate disclosure: links to Whop on this site are affiliate links. We may earn a commission from the seller at no extra cost to you. Independent guide, not run by or affiliated with Uncharted Territory.</p>
+</footer>
+</body>
     </html>
   )
 }

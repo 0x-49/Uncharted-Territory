@@ -15,13 +15,13 @@ export const comparisons = [
       'Consistent focus on small-cap momentum day trading',
     ],
     competitorWeaknesses: [
-      'Pricing starts at $199/month — more than 2× UCT',
+      'Pricing starts at $199/month more than 2× UCT',
       'Style coverage limited to small-cap day trading',
       'Single-trader voice (Ross) for the live experience',
       'No bundled charting / AI tooling beyond Warrior Scanner',
     ],
     comparisonTable: [
-      { feature: 'Price',                       uct: '$79.99 / 28 days',                 competitor: '$199+ / month',                  edge: 'uct' },
+      { feature: 'Price',                       uct: '$89.99 / 28 days',                 competitor: '$199+ / month',                  edge: 'uct' },
       { feature: 'Trading styles covered',      uct: 'Day, swing, options',              competitor: 'Day (small-cap momentum)',       edge: 'uct' },
       { feature: 'Number of active traders',    uct: 'Six traders',                      competitor: 'One primary (Ross Cameron)',     edge: 'uct' },
       { feature: 'Live sessions per month',     uct: '50+ workshops + daily Zoom',       competitor: 'Daily chatroom (live)',          edge: 'uct' },
@@ -34,10 +34,10 @@ export const comparisons = [
       uct:
         "Traders who want to stress-test multiple styles (day, swing, options) under one roof, with a daily live Zoom and a sub-$100 price point. The 7-day money-back guarantee removes the financial risk of finding out.",
       competitor:
-        "Pure small-cap momentum day traders who want a recognised brand, a structured course library and the Warrior Scanner — and are happy to pay $199+/mo for that focus.",
+        "Pure small-cap momentum day traders who want a recognised brand, a structured course library and the Warrior Scanner and are happy to pay $199+/mo for that focus.",
     },
     bottomLine:
-      "If you specifically want to trade small-caps with the Warrior playbook, Warrior Trading is a credible category leader. If you want to trade across day, swing and options at less than half the price — with six traders and a daily live Zoom — Uncharted Territory is the more efficient, more flexible path.",
+      "If you specifically want to trade small-caps with the Warrior playbook, Warrior Trading is a credible category leader. If you want to trade across day, swing and options at less than half the price with six traders and a daily live Zoom Uncharted Territory is the more efficient, more flexible path.",
   },
   {
     slug: 'bear-bull-traders',
@@ -50,18 +50,18 @@ export const comparisons = [
     competitorTagline: 'Day-trading community founded by Dr. Andrew Aziz',
     competitorStrengths: [
       'Founder Dr. Andrew Aziz is widely-recognised in retail trading',
-      'Long operating history — nearly a decade of community building',
+      'Long operating history nearly a decade of community building',
       'Beginner-friendly structured course library',
       'Established public profile and documented trading',
     ],
     competitorWeaknesses: [
-      'Primary focus is day trading — narrower style coverage',
+      'Primary focus is day trading narrower style coverage',
       'No bundled AI / charting platform comparable to Deepvue AI',
       'Verified-rating signal less quantified than UCT\'s 5.0 / 162 reviews on Whop',
-      'Slightly higher monthly price ($99 vs $79.99)',
+      'Slightly higher monthly price ($99 vs $89.99)',
     ],
     comparisonTable: [
-      { feature: 'Price',                       uct: '$79.99 / 28 days',                 competitor: '$99 / month',                    edge: 'uct' },
+      { feature: 'Price',                       uct: '$89.99 / 28 days',                 competitor: '$99 / month',                    edge: 'uct' },
       { feature: 'Trading styles covered',      uct: 'Day, swing, options',              competitor: 'Day trading (primary focus)',    edge: 'uct' },
       { feature: 'Number of active traders',    uct: 'Six traders',                      competitor: 'Multiple moderators',            edge: 'tie' },
       { feature: 'Live sessions per month',     uct: '50+ workshops + daily Zoom',       competitor: 'Daily chatroom + some workshops', edge: 'uct' },
@@ -78,7 +78,7 @@ export const comparisons = [
         "Day traders who want a long-established brand, a deep beginner-friendly course library, and learning under Dr. Andrew Aziz's public methodology.",
     },
     bottomLine:
-      "If you want a pure day-trading focus and value a long-running, course-driven brand led by Dr. Andrew Aziz, Bear Bull Traders is a credible choice. If you want broader style coverage, bundled AI tools and a slightly lower price — with a verified 5.0 rating on Whop to back it — Uncharted Territory is the stronger value.",
+      "If you want a pure day-trading focus and value a long-running, course-driven brand led by Dr. Andrew Aziz, Bear Bull Traders is a credible choice. If you want broader style coverage, bundled AI tools and a slightly lower price with a verified 5.0 rating on Whop to back it Uncharted Territory is the stronger value.",
   },
 ];
 

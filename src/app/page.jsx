@@ -24,7 +24,7 @@ export default function Home() {
         <Hero />
         <Ticker />
         <PainSection />
-        {/* Mid-funnel CTA #1 — after pain, before features. Reader feels the pain, gets shown a way out. */}
+        {/* Mid-funnel CTA #1 after pain, before features. Reader feels the pain, gets shown a way out. */}
         <InlineCTA
           variant="subtle"
           eyebrow="If any of this hits home"
@@ -35,22 +35,22 @@ export default function Home() {
         <Features />
         <LivePlatform />
         <Team />
-        {/* Mid-funnel CTA #2 — after meeting the traders, before schedule. Trust peak. */}
+        {/* Mid-funnel CTA #2 after meeting the traders, before schedule. Trust peak. */}
         <InlineCTA
           variant="amber"
           eyebrow="Trade alongside the team"
           title="Get the daily 7:30 AM Zoom in your calendar."
-          subtitle="$79.99 / 28 days · cancel anytime via Whop"
+          subtitle="$89.99 / 28 days · cancel anytime via Whop"
           ctaText="Join Uncharted Territory →"
         />
         <Schedule />
         <Testimonials />
-        {/* Mid-funnel CTA #3 — peak social-proof moment, strike while iron is hot. */}
+        {/* Mid-funnel CTA #3 peak social-proof moment, strike while iron is hot. */}
         <InlineCTA
           variant="subtle"
           eyebrow="Verified by 162 reviews"
           title="Same room. Same Zoom. Try it for 7 days."
-          subtitle="Full refund inside the first week — no questions asked"
+          subtitle="Full refund inside the first week no questions asked"
           ctaText="Start the 7-Day Trial →"
         />
         <TrustBadges />

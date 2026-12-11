@@ -74,7 +74,7 @@ export default function Hero() {
           One paid room that actually trades what it teaches.
         </p>
         <div className="reveal animate-slide-up animate-delay-200 inline-flex items-center gap-2 mb-8 md:mb-10 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10">
-          <span className="font-mono text-xs text-white/70">$79.99 / 28 days</span>
+          <span className="font-mono text-xs text-white/70">$89.99 / 28 days</span>
           <span className="w-px h-3 bg-white/15" />
           <span className="font-mono text-xs text-emerald-400">7-day money-back</span>
         </div>
