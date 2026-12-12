@@ -338,3 +338,12 @@ html {
 }
 
 /* No reveal fallback needed content is visible by default; JS opts in to hide-then-reveal */
+
+/* visual-wave-e: slim cookie banner, never covers headline on mobile */
+@media (max-width:640px){
+ .tt-root{left:8px!important;right:8px!important;bottom:8px!important;width:auto!important;max-width:none!important;padding:10px 12px!important;font-size:13px!important;line-height:17px!important;border-radius:14px!important}
+ .tt-root p{margin:0 0 6px!important;font-size:13px!important;line-height:17px!important}
+ .tt-row{flex-wrap:nowrap!important;gap:6px!important;margin-top:6px!important}
+ .tt-btn{min-width:0!important;flex:1 1 0!important;min-height:40px!important;padding:8px 2px!important;font-size:13px!important}
+ .tt-x{width:36px!important;height:36px!important;top:2px!important;right:2px!important}
+}
