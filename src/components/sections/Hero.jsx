@@ -7,7 +7,7 @@ export default function Hero() {
   const heroRef = useRevealOnScroll()
 
   return (
-    <section ref={heroRef} className="relative flex items-center justify-center overflow-hidden pt-28 pb-24 md:pt-32">
+    <section ref={heroRef} className="relative flex items-center justify-center overflow-hidden pt-24 pb-14 md:pt-28">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-ut-bg/50 to-ut-bg" />
 
       <div className="absolute inset-0 opacity-[0.03]" style={{
@@ -108,7 +108,12 @@ export default function Hero() {
         </div>
 
 
-        <div className="mx-auto mt-7 grid max-w-3xl gap-px overflow-hidden rounded-2xl border border-amber-400/25 bg-amber-400/15 text-left sm:grid-cols-3">
+        <figure className="vp3-fig mx-auto mt-2 max-w-3xl text-left">
+          <img src="/brand/uncharted-people.jpg" alt="The traders named by Uncharted Territory: Patrick (TSDR), Bracco, Elite Swing Traders, Manrav, Jersace and Alex Jones" width="1200" height="475" className="rounded-2xl border border-white/15" />
+          <figcaption className="vp3-cap text-white/70">The people in the room, from Uncharted Territory's own site (uctintelligence.com), cropped to the trader row. Vendor artwork, not our photography.</figcaption>
+        </figure>
+
+        <div className="mx-auto mt-5 grid max-w-3xl gap-px overflow-hidden rounded-2xl border border-amber-400/25 bg-amber-400/15 text-left sm:grid-cols-3">
           {[
             ["$89.99 / 28 days", "Live Trading Room on Whop. Confirm the live price and renewal term at checkout."],
             ["Daily 7:30 AM Zoom", "Live sessions with Bracco and TSDR, plus live alerts from six traders."],
