@@ -65,7 +65,7 @@ export default function Hero() {
             className="block text-[clamp(0.75rem,1.8vw,1rem)] font-medium text-white/55 tracking-[0.35em] uppercase mt-3"
             style={{ fontFamily: 'var(--font-dm-sans)', letterSpacing: '0.35em' }}
           >
-            Trading Community: An Independent Review
+            Trading Community: An Independent Guide
           </span>
         </h1>
 
