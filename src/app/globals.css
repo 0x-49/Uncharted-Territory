@@ -377,4 +377,5 @@ body{display:flex!important;flex-direction:column!important;padding-bottom:0!imp
 .vp3-fig img{display:block;width:100%;height:auto;object-fit:cover}
 .vp3-cap{font-size:11px;line-height:1.45;opacity:.72;margin:8px 2px 0;text-align:left}
 @media(max-width:640px){.vp3-fig img{max-height:240px}.vp3-cap{font-size:10.5px}}
-
+/* visual-pass3-c mobile */
+@media(max-width:640px){.pt-24{padding-top:4.5rem!important}.vp3-fig img{max-height:200px}}
