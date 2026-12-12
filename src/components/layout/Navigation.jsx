@@ -35,7 +35,6 @@ export default function Navigation() {
             <img src="/icon.avif" alt="Uncharted Territory" className="w-9 h-9 rounded-lg object-contain" />
             <div className="flex flex-col">
               <span className="font-display text-lg tracking-widest text-white leading-none">UNCHARTED</span>
-              <span className="font-mono text-[9px] tracking-[0.3em] text-white/55 -mt-0.5">Territory · independent review</span>
             </div>
           </a>
 
