@@ -74,9 +74,9 @@ export default function Hero() {
           One paid room that actually trades what it teaches.
         </p>
         <div className="inline-flex items-center gap-2 mb-5 md:mb-6 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10">
-          <span className="font-mono text-xs text-white/70">$89.99 / 28 days</span>
+          <span className="font-mono text-xs text-white/70">$200 / month</span>
           <span className="w-px h-3 bg-white/15" />
-          <span className="font-mono text-xs text-emerald-400">7-day money-back</span>
+          <span className="font-mono text-xs text-emerald-400">Check terms on Whop</span>
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-7">
@@ -89,7 +89,7 @@ export default function Hero() {
           >
             <span className="absolute inset-0 bg-gradient-to-r from-ut-amber via-ut-amberl to-ut-amberd" />
             <span className="relative flex items-center justify-center gap-2.5">
-              Join Uncharted Territory, $89.99 / 28 days
+              Alternative: Stock Levels University, $200 per month
               <svg className="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
@@ -115,7 +115,7 @@ export default function Hero() {
 
         <div className="mx-auto mt-5 grid max-w-3xl gap-px overflow-hidden rounded-2xl border border-amber-400/25 bg-amber-400/15 text-left sm:grid-cols-3">
           {[
-            ["$89.99 / 28 days", "Live Trading Room on Whop. Confirm the live price and renewal term at checkout."],
+            ["$200 / month", "Live Trading Room on Whop. Confirm the live price and renewal term at checkout."],
             ["Daily 7:30 AM Zoom", "Live sessions with Bracco and TSDR, plus live alerts from six traders."],
             ["Workshops most nights", "Teaching after the session, so the room trades what it teaches."],
           ].map(([title, copy]) => (

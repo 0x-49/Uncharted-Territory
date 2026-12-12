@@ -26,7 +26,7 @@ export default function FinalCTA() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <a
-            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+            href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             onClick={trackAffiliate('final_cta')}
@@ -41,7 +41,7 @@ export default function FinalCTA() {
             </span>
           </a>
           <a
-            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+            href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             className="px-8 py-5 rounded-xl font-medium border-2 border-white/20 text-white/70 hover:text-white hover:border-ut-amber/50 hover:bg-ut-amber/5 transition-all text-lg"
@@ -57,7 +57,7 @@ export default function FinalCTA() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            $89.99/28 days
+            $200/month
           </span>
           <span className="flex items-center gap-2">
             <div className="w-8 h-8 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center">
@@ -73,7 +73,7 @@ export default function FinalCTA() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
               </svg>
             </div>
-            7-day money-back guarantee
+            Check current terms on Whop
           </span>
         </div>
       </div>

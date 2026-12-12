@@ -1,12 +1,11 @@
-export const AFFILIATE_LINK = 'https://whop.com/uncharted-territory/uncharted?a=digitalartlab'
+export const AFFILIATE_LINK = 'https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab'
 
 // Legacy aliases always use AFFILIATE_LINK for new code.
 export const WHOP_URL = AFFILIATE_LINK
 export const WHOP_CHECKOUT_URL = AFFILIATE_LINK
 
-// All numeric claims below are reconciled against the live Whop product page.
-// Last verified: 2026-04-29 against https://whop.com/uncharted-territory/uncharted?a=digitalartlab
-export const VERIFIED_AT = '2026-04-29'
+// Uncharted Territory Whop page returned 404 on 2026-12-12. Primary link is the labelled alternative, Stock Levels University at $200/month (registry panel extract 4 Dec 2026, live page checked 2026-12-12).
+export const VERIFIED_AT = '2026-12-12'
 
 export const COMMUNITY_STATS = {
   // Live Whop page shows "892 joined" kept as exact verified number.
@@ -21,10 +20,10 @@ export const COMMUNITY_STATS = {
 }
 
 export const PRICING = {
-  price: '$89.99',
-  period: '28 days',
+  price: '$200',
+  period: 'month',
   cancellation: 'Cancel anytime',
-  guarantee: '7-day money-back guarantee',
+  guarantee: 'Check current terms on Whop',
 }
 
 export const SOCIAL_LINKS = {

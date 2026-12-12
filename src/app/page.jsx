@@ -20,6 +20,7 @@ export default function Home() {
   return (
     <ErrorBoundary>
       <Navigation />
+      <section aria-label="Availability update" style={{background:"#f59e0b",color:"#111827",padding:"14px 20px",textAlign:"center",fontWeight:700,lineHeight:1.5}}>Update, 12 December 2026: the Uncharted Territory product page on Whop returns 404, so it is unavailable to buy through this site. Buttons below now go to a clearly labelled alternative, Stock Levels University, at $200 per month on Whop. It is a different trading product, not Uncharted Territory.</section>
       <main>
         <Hero />
         <Ticker />
@@ -29,8 +30,8 @@ export default function Home() {
           variant="subtle"
           eyebrow="If any of this hits home"
           title="See what daily live trading actually looks like."
-          subtitle="7-day money-back guarantee · no card needed for the trial"
-          ctaText="See the Platform →"
+          subtitle="Alternative: Stock Levels University, $200 per month on Whop"
+          ctaText="See alternative: Stock Levels University →"
         />
         <Features />
         <LivePlatform />
@@ -40,8 +41,8 @@ export default function Home() {
           variant="amber"
           eyebrow="Trade alongside the team"
           title="Get the daily 7:30 AM Zoom in your calendar."
-          subtitle="$89.99 / 28 days · cancel anytime via Whop"
-          ctaText="Join Uncharted Territory →"
+          subtitle="Alternative: Stock Levels University, $200 per month on Whop"
+          ctaText="See alternative: Stock Levels University →"
         />
         <Schedule />
         <Testimonials />
@@ -49,9 +50,9 @@ export default function Home() {
         <InlineCTA
           variant="subtle"
           eyebrow="Verified by 162 reviews"
-          title="Same room. Same Zoom. Try it for 7 days."
-          subtitle="Full refund inside the first week no questions asked"
-          ctaText="Start the 7-Day Trial →"
+          title="Uncharted Territory is unavailable on Whop. Compare the alternative."
+          subtitle="Alternative: Stock Levels University, $200 per month on Whop"
+          ctaText="See alternative: Stock Levels University →"
         />
         <TrustBadges />
         <Pricing />

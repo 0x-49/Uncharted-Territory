@@ -34,12 +34,12 @@ export default function Ticker() {
           </div>
 
           <a
-            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+            href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             className="text-xs text-ut-amber hover:text-ut-ambers transition-colors font-medium flex-shrink-0"
           >
-            Start Free Trial →
+            See Alternative →
           </a>
         </div>
       </div>

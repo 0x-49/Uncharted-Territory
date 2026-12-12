@@ -30,7 +30,7 @@ const firaCode = Fira_Code({
 
 export const metadata = {
   title: "Uncharted Territory Review: Live Trading Room",
-  description: "Independent Uncharted Territory review: the live trading room at $89.99 per 28 days on Whop, session fit, and who should pause before joining.",
+  description: "Independent Uncharted Territory review: the live trading room at $200 per month on Whop, session fit, and who should pause before joining.",
   keywords: [
     'Uncharted Territory trading',
     'trading discord community',
@@ -55,7 +55,7 @@ export const metadata = {
   },
   openGraph: {
     title: "Uncharted Territory Review: Live Trading Room",
-    description: "Independent Uncharted Territory review: the live trading room at $89.99 per 28 days on Whop, session fit, and who should pause before joining.",
+    description: "Independent Uncharted Territory review: the live trading room at $200 per month on Whop, session fit, and who should pause before joining.",
     url: './',
     siteName: 'JoinUnchartedTerritory (independent guide)',
     locale: 'en_GB',
@@ -72,7 +72,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: "Uncharted Territory Review: Live Trading Room",
-    description: "Independent Uncharted Territory review: the live trading room at $89.99 per 28 days on Whop, session fit, and who should pause before joining.",
+    description: "Independent Uncharted Territory review: the live trading room at $200 per month on Whop, session fit, and who should pause before joining.",
     images: ['/icon.avif'],
   },
   robots: {
@@ -112,7 +112,7 @@ export default function RootLayout({ children }) {
           '@id': 'https://joinunchartedterritory.com/#subject',
           name: 'Uncharted Territory',
           description: 'Trading community run by Bracco and TSDR, sold on Whop. Subject of this independent review.',
-          sameAs: ['https://whop.com/uncharted-territory/uncharted?a=digitalartlab', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
+          sameAs: ['https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab', 'https://x.com/Braczyy', 'https://x.com/TSDR_Trading'],
         },
       ],
     },
@@ -133,17 +133,17 @@ export default function RootLayout({ children }) {
         {
           '@type': 'Question',
           name: 'How much does Uncharted Territory cost?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $89.99 per 28 days with a 7-day money-back guarantee and no long-term contract.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory costs $200 per month with a Check current terms on Whop and no long-term contract.' },
         },
         {
           '@type': 'Question',
           name: 'Is there a free trial for Uncharted Territory?',
-          acceptedAnswer: { '@type': 'Answer', text: 'There is no free trial, but there is a 7-day money-back guarantee, full refund, no questions asked.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory is unavailable on Whop as of 12 December 2026. The labelled alternative is Stock Levels University at $200 per month; check its current terms on Whop.' },
         },
         {
           '@type': 'Question',
           name: 'How does Uncharted Territory compare to Warrior Trading?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory at $89.99/28 days offers 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Warrior Trading costs $199+/month and covers day trading only. Uncharted Territory was listed at $200/month and offered 6 traders across day, swing, and options styles, plus Deepvue AI free ($150/month value).' },
         },
         {
           '@type': 'Question',
@@ -164,7 +164,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en-GB" className={`${bebasNeue.variable} ${dmSans.variable} ${firaCode.variable}`}>
       <head>
-        <link rel="preconnect" href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab" crossOrigin="anonymous" />
+        <link rel="preconnect" href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="//whop.com" />
         <link rel="dns-prefetch" href="//fonts.googleapis.com" />
         <link rel="manifest" href="/site.webmanifest" />

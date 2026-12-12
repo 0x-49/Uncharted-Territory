@@ -63,12 +63,12 @@ export default function Navigation() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+              href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 bg-ut-amber text-ut-bg font-bold text-sm rounded-lg hover:bg-ut-ambers hover:shadow-[0_0_25px_rgba(245,158,11,0.4)] transition-all duration-300"
             >
-              Join Now
+              Alternative: Stock Levels University
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
@@ -113,12 +113,12 @@ export default function Navigation() {
             )
           )}
           <a
-            href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+            href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
             target="_blank"
             rel="noopener noreferrer"
             className="block mx-4 mt-3 px-4 py-3 bg-ut-amber text-ut-bg font-semibold text-sm rounded-lg text-center"
           >
-            Join Now
+            Alternative: Stock Levels University
           </a>
         </div>
       </div>

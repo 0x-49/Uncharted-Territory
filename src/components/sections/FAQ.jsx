@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     question: 'Is there a free trial?',
-    answer: 'There is no free trial, but there is a 7-day money-back guarantee. If you join and are not satisfied within your first week, you receive a full refund with no questions asked. This gives you a complete trading week to evaluate the community at zero risk.',
+    answer: 'Uncharted Territory is unavailable on Whop as of 12 December 2026. The labelled alternative on this site is Stock Levels University at $200 per month; check its current trial, refund and cancellation terms on Whop before paying.',
   },
   {
     question: 'Can I cancel anytime?',
@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     question: 'How does Uncharted Territory compare to Warrior Trading or Investors Underground?',
-    answer: 'Warrior Trading costs $199+/month and focuses primarily on momentum day trading. Investors Underground costs $297+/month. Uncharted Territory at $89.99/28 days offers 6 traders across multiple styles (day, swing, options), plus Deepvue AI included free, a $150/month value. It is the most comprehensive package at its price point.',
+    answer: 'Warrior Trading costs $199+/month and focuses primarily on momentum day trading. Investors Underground costs $297+/month. Uncharted Territory was listed at $200/month and offered 6 traders across multiple styles (day, swing, options), plus Deepvue AI included free, a $150/month value. It is the most comprehensive package at its price point.',
   },
   {
     question: 'Do I need experience to join?',

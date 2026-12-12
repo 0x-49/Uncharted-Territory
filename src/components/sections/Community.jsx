@@ -90,12 +90,12 @@ export default function Community() {
         </div>
 
         <a
-          href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+          href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 px-8 py-4 bg-ut-amber text-black font-bold rounded-xl hover:bg-ut-ambers hover:shadow-[0_0_40px_rgba(245,158,11,0.4)] transition-all duration-300 group"
         >
-          Join the Community
+          See the alternative
           <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
           </svg>

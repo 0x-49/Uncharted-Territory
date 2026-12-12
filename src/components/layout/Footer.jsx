@@ -1,6 +1,6 @@
 const footerLinks = {
   community: [
-    { label: 'Join Now', href: 'https://whop.com/uncharted-territory/uncharted?a=digitalartlab', external: true },
+    { label: 'Alternative: Stock Levels University', href: 'https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab', external: true },
     { label: 'Reviews', href: '/#reviews' },
     { label: 'Pricing', href: '/#pricing' },
     { label: 'FAQ', href: '/#faq' },
@@ -73,7 +73,7 @@ export default function Footer() {
                 {socialIcons.twitter}
               </a>
               <a
-                href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+                href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-lg bg-white/5 border border-white/10 flex items-center justify-center text-white/55 hover:text-indigo-400 hover:border-indigo-400/30 transition-all"

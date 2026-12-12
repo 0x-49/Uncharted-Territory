@@ -8,7 +8,7 @@ import { useRevealOnScroll } from '@/hooks/useRevealOnScroll'
 export default function InlineCTA({
   eyebrow = 'Ready to start',
   title = 'See it from the inside.',
-  subtitle = '7-day money-back guarantee · cancel anytime',
+  subtitle = 'Check current terms on Whop · cancel anytime',
   ctaText = 'Try Uncharted Territory →',
   variant = 'amber', // 'amber' | 'subtle'
 }) {

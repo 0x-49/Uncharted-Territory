@@ -148,19 +148,19 @@ export default function Schedule() {
             </div>
 
             <a
-              href="https://whop.com/uncharted-territory/uncharted?a=digitalartlab"
+              href="https://whop.com/stock-levels-university/stock-levels-university?a=digitalartlab"
               target="_blank"
               rel="noopener noreferrer"
               className="block bg-gradient-to-r from-ut-amber to-ut-amberd rounded-xl p-5 hover:shadow-[0_0_30px_rgba(245,158,11,0.3)] transition-all group"
             >
               <div className="flex items-center justify-between mb-2">
-                <div className="font-mono text-xs text-black/60 uppercase tracking-widest">Join Now</div>
+                <div className="font-mono text-xs text-black/60 uppercase tracking-widest">Alternative: Stock Levels</div>
                 <svg className="w-5 h-5 text-black/60 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </div>
-              <div className="font-display text-black text-3xl tracking-wider mb-1">$89.99</div>
-              <div className="font-mono text-xs text-black/60 uppercase tracking-widest mb-2">28 days - Cancel anytime</div>
+              <div className="font-display text-black text-3xl tracking-wider mb-1">$200</div>
+              <div className="font-mono text-xs text-black/60 uppercase tracking-widest mb-2">per month - check terms on Whop</div>
               <div className="text-sm text-black/70">
                 Full access to all features
               </div>
