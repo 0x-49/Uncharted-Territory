@@ -7,7 +7,7 @@ export default function Hero() {
   const heroRef = useRevealOnScroll()
 
   return (
-    <section ref={heroRef} className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section ref={heroRef} className="relative flex items-center justify-center overflow-hidden pt-28 pb-24 md:pt-32">
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-ut-bg/50 to-ut-bg" />
 
       <div className="absolute inset-0 opacity-[0.03]" style={{
@@ -50,7 +50,7 @@ export default function Hero() {
       </div>
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
-        <div className="reveal animate-slide-up inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-white/10 bg-white/[0.03] mb-8 md:mb-10">
+        <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-white/10 bg-white/[0.03] mb-5 md:mb-6">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
@@ -58,7 +58,7 @@ export default function Hero() {
           <span className="text-xs font-medium text-white/60 tracking-wide">Live Daily - Bracco & TSDR</span>
         </div>
 
-        <h1 className="reveal animate-slide-up animate-delay-100 font-display text-[clamp(2.5rem,8vw,6rem)] text-white leading-[1] tracking-tight mb-4 md:mb-6">
+        <h1 className="font-display text-[clamp(2.4rem,7vw,4.75rem)] text-white leading-[1] tracking-tight mb-4 md:mb-6">
           <span className="block">UNCHARTED</span>
           <span className="block text-amber-grad">TERRITORY</span>
           <span
@@ -69,17 +69,17 @@ export default function Hero() {
           </span>
         </h1>
 
-        <p className="reveal animate-slide-up animate-delay-200 text-base md:text-lg text-white/55 max-w-xl mx-auto mb-3 md:mb-4 leading-relaxed px-4">
+        <p className="text-base md:text-lg text-white/55 max-w-xl mx-auto mb-3 md:mb-4 leading-relaxed px-4">
           Daily 7:30 AM Zoom · live alerts from six traders · workshops most nights.
           One paid room that actually trades what it teaches.
         </p>
-        <div className="reveal animate-slide-up animate-delay-200 inline-flex items-center gap-2 mb-8 md:mb-10 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10">
+        <div className="inline-flex items-center gap-2 mb-5 md:mb-6 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10">
           <span className="font-mono text-xs text-white/70">$89.99 / 28 days</span>
           <span className="w-px h-3 bg-white/15" />
           <span className="font-mono text-xs text-emerald-400">7-day money-back</span>
         </div>
 
-        <div className="reveal animate-slide-up animate-delay-300 flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-7">
           <a
             href={AFFILIATE_LINK}
             target="_blank"
@@ -89,7 +89,7 @@ export default function Hero() {
           >
             <span className="absolute inset-0 bg-gradient-to-r from-ut-amber via-ut-amberl to-ut-amberd" />
             <span className="relative flex items-center justify-center gap-2.5">
-              Join Uncharted Territory
+              Join Uncharted Territory, $89.99 / 28 days
               <svg className="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
@@ -107,7 +107,20 @@ export default function Hero() {
           </a>
         </div>
 
-        <div className="reveal animate-slide-up animate-delay-400 flex flex-col items-center gap-4">
+
+        <div className="mx-auto mt-7 grid max-w-3xl gap-px overflow-hidden rounded-2xl border border-amber-400/25 bg-amber-400/15 text-left sm:grid-cols-3">
+          {[
+            ["$89.99 / 28 days", "Live Trading Room on Whop. Confirm the live price and renewal term at checkout."],
+            ["Daily 7:30 AM Zoom", "Live sessions with Bracco and TSDR, plus live alerts from six traders."],
+            ["Workshops most nights", "Teaching after the session, so the room trades what it teaches."],
+          ].map(([title, copy]) => (
+            <div key={title} className="bg-[#0b0f14] p-5">
+              <p className="font-mono text-sm font-bold text-amber-300">{title}</p>
+              <p className="mt-2 text-sm leading-relaxed text-white/60">{copy}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-6 flex flex-col items-center gap-4">
           <div className="flex flex-wrap items-center justify-center gap-5 md:gap-6 text-xs text-white/55">
             <div className="flex items-center gap-1.5">
               <span className="text-ut-amber text-sm">★★★★★</span>
@@ -122,11 +135,6 @@ export default function Hero() {
             &ldquo;You&rsquo;ll learn more in a few days here than in a year in 99% of other trading rooms&rdquo; &mdash; Verified Whop Member
           </p>
         </div>
-      </div>
-
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 text-white/50">
-        <span className="text-[10px] tracking-[0.2em] uppercase">Scroll</span>
-        <div className="w-px h-6 bg-gradient-to-b from-white/20 to-transparent" />
       </div>
     </section>
   )
