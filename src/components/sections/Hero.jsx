@@ -136,7 +136,7 @@ export default function Hero() {
             <span><span className="text-white/70 font-medium">6</span> expert traders</span>
           </div>
           <p className="text-[11px] text-white/50 italic max-w-md text-center leading-relaxed px-4">
-            &ldquo;You&rsquo;ll learn more in a few days here than in a year in 99% of other trading rooms&rdquo; &mdash; Verified Whop Member
+            &ldquo;You&rsquo;ll learn more in a few days here than in a year in 99% of other trading rooms&rdquo;, Verified Whop Member
           </p>
         </div>
       </div>
