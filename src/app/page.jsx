@@ -5,7 +5,6 @@ import Hero from '@/components/sections/Hero'
 import Ticker from '@/components/sections/Ticker'
 import PainSection from '@/components/sections/PainSection'
 import Features from '@/components/sections/Features'
-import LivePlatform from '@/components/sections/LivePlatform'
 import Team from '@/components/sections/Team'
 import Schedule from '@/components/sections/Schedule'
 import Testimonials from '@/components/sections/Testimonials'
@@ -34,7 +33,7 @@ export default function Home() {
           ctaText="See alternative: Stock Levels University →"
         />
         <Features />
-        <LivePlatform />
+        
         <Team />
         {/* Mid-funnel CTA #2 after meeting the traders, before schedule. Trust peak. */}
         <InlineCTA

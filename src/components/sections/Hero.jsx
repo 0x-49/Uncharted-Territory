@@ -55,7 +55,7 @@ export default function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
           </span>
-          <span className="text-xs font-medium text-white/60 tracking-wide">Live Daily - Bracco & TSDR</span>
+          <span className="text-xs font-medium text-white/60 tracking-wide">No longer listed on Whop, checked 19 Dec 2026</span>
         </div>
 
         <h1 className="font-display text-[clamp(2.4rem,7vw,4.75rem)] text-white leading-[1] tracking-tight mb-4 md:mb-6">
@@ -70,11 +70,10 @@ export default function Hero() {
         </h1>
 
         <p className="text-base md:text-lg text-white/55 max-w-xl mx-auto mb-3 md:mb-4 leading-relaxed px-4">
-          Daily 7:30 AM Zoom · live alerts from six traders · workshops most nights.
-          One paid room that actually trades what it teaches.
+          Uncharted Territory was a paid trading room built around a daily 7:30 AM Zoom, live alerts from six traders and workshops most nights. Its Whop product page now returns 404, so it cannot be joined. This page records what it was, and the buttons point to the alternatives listed here.
         </p>
         <div className="inline-flex items-center gap-2 mb-5 md:mb-6 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10">
-          <span className="font-mono text-xs text-white/70">$200 / month</span>
+          <span className="font-mono text-xs text-white/70">Uncharted Territory: closed on Whop</span>
           <span className="w-px h-3 bg-white/15" />
           <span className="font-mono text-xs text-emerald-400">Check terms on Whop</span>
         </div>
@@ -115,9 +114,9 @@ export default function Hero() {
 
         <div className="mx-auto mt-5 grid max-w-3xl gap-px overflow-hidden rounded-2xl border border-amber-400/25 bg-amber-400/15 text-left sm:grid-cols-3">
           {[
-            ["$200 / month", "Live Trading Room on Whop. Confirm the live price and renewal term at checkout."],
-            ["Daily 7:30 AM Zoom", "Live sessions with Bracco and TSDR, plus live alerts from six traders."],
-            ["Workshops most nights", "Teaching after the session, so the room trades what it teaches."],
+            ["Closed on Whop", "The Uncharted Territory product page returns 404. It cannot be joined; see the alternatives instead."],
+            ["Daily 7:30 AM Zoom", "The room ran live sessions with Bracco and TSDR, plus live alerts from six traders."],
+            ["Workshops most nights", "Teaching after the session was part of the offer while the room was live."],
           ].map(([title, copy]) => (
             <div key={title} className="bg-[#0b0f14] p-5">
               <p className="font-mono text-sm font-bold text-amber-300">{title}</p>

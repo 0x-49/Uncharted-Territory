@@ -8,7 +8,7 @@ const faqs = [
     answer: 'Uncharted Territory has been operating since 2022 with an active member base and a 5.0-star rating from 162 verified reviews on Whop. The founders, Bracco and TSDR, are active traders who trade alongside members daily, not just instructors. You can read every review directly on Whop before buying.',
   },
   {
-    question: 'Is there a free trial?',
+    question: 'Is there a trial?',
     answer: 'Uncharted Territory is unavailable on Whop as of 12 December 2026. The labelled alternative on this site is Stock Levels University at $200 per month; check its current trial, refund and cancellation terms on Whop before paying.',
   },
   {

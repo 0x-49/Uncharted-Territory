@@ -53,7 +53,7 @@ export default function PainSection() {
             <div className="relative rounded-2xl overflow-hidden border border-white/10 group">
               <div className="absolute inset-0 bg-gradient-to-t from-ut-bg via-transparent to-transparent z-10" />
               <img
-                src="/hero-bg.jpg"
+                src="/brand/uncharted-people.jpg"
                 alt="Professional trading setup with multiple monitors showing live charts"
                 className="w-full h-72 object-cover group-hover:scale-105 transition-transform duration-500"
                 style={{ filter: 'saturate(0.2) brightness(0.5)' }}

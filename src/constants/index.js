@@ -4,7 +4,7 @@ export const AFFILIATE_LINK = 'https://whop.com/stock-levels-university/stock-le
 export const WHOP_URL = AFFILIATE_LINK
 export const WHOP_CHECKOUT_URL = AFFILIATE_LINK
 
-// Uncharted Territory Whop page returned 404 on 2026-12-12. Primary link is the labelled alternative, Stock Levels University at $200/month (registry panel extract 4 Dec 2026, live page checked 2026-12-12).
+// Uncharted Territory Whop page returned 404 on 2026-12-12. Primary link is the labelled alternative, Stock Levels University at $200/month (registry Whop listing 4 Dec 2026, live page checked 2026-12-12).
 export const VERIFIED_AT = '2026-12-12'
 
 export const COMMUNITY_STATS = {

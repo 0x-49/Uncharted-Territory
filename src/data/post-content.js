@@ -1080,7 +1080,7 @@ export const postContent = {
       <li>You want the highest live session volume in this price range (50+ workshops/month)</li>
       <li>You want Deepvue AI included as a research tool</li>
       <li>You prioritize the best verified rating in the space (5.0/5)</li>
-      <li>You want a 7-day money-back guarantee as a risk-free trial</li>
+      <li>You want a 7-day money-back guarantee as a risk-trial</li>
     </ul>
 
     <h2>Verdict</h2>

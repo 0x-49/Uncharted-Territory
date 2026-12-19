@@ -137,7 +137,7 @@ export default function RootLayout({ children }) {
         },
         {
           '@type': 'Question',
-          name: 'Is there a free trial for Uncharted Territory?',
+          name: 'Is there a trial for Uncharted Territory?',
           acceptedAnswer: { '@type': 'Answer', text: 'Uncharted Territory is unavailable on Whop as of 12 December 2026. The labelled alternative is Stock Levels University at $200 per month; check its current terms on Whop.' },
         },
         {
@@ -196,10 +196,6 @@ export default function RootLayout({ children }) {
             </Script>
           </>
         )}
-      <footer style={{ borderTop: '1px solid #333', padding: '24px 20px', textAlign: 'center', fontSize: 13 }}>
-<p><a href="/privacy">Privacy policy</a>{' · '}<a href="/terms">Terms</a></p>
-<p>Affiliate disclosure: links to Whop on this site are affiliate links. We may earn a commission from the seller at no extra cost to you. Independent guide, not run by or affiliated with Uncharted Territory.</p>
-</footer>
 </body>
     </html>
   )
