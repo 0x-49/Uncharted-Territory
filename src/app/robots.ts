@@ -6,6 +6,8 @@ import { MetadataRoute } from 'next'
 // Machine-readable summaries: https://joinunchartedterritory.com/llms.txt
 // Next.js cannot emit comment lines in robots.txt, so these notes live here.
 
+export const dynamic = 'force-static'
+
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [

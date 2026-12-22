@@ -8,8 +8,9 @@ export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }))
 }
 
-export function generateMetadata({ params }) {
-  const post = getPostBySlug(params.slug)
+export async function generateMetadata({ params }) {
+  const { slug } = await params
+  const post = getPostBySlug(slug)
   if (!post) return {}
   return {
     title: `${post.title} | JoinUnchartedTerritory (independent guide)`,
@@ -176,8 +177,9 @@ function RelatedPosts({ currentSlug, category }) {
   )
 }
 
-export default function BlogPostPage({ params }) {
-  const post = getPostBySlug(params.slug)
+export default async function BlogPostPage({ params }) {
+  const { slug } = await params
+  const post = getPostBySlug(slug)
   if (!post) notFound()
 
   const articleSchema = JSON.stringify({

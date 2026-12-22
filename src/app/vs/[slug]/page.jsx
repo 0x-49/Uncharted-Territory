@@ -9,8 +9,9 @@ export function generateStaticParams() {
   return getAllComparisonSlugs().map((slug) => ({ slug }))
 }
 
-export function generateMetadata({ params }) {
-  const cmp = getComparison(params.slug)
+export async function generateMetadata({ params }) {
+  const { slug } = await params
+  const cmp = getComparison(slug)
   if (!cmp) return { title: 'Comparison not found | JoinUnchartedTerritory (independent guide)' }
   const url = `https://joinunchartedterritory.com/vs/${cmp.slug}`
   return {
@@ -55,8 +56,9 @@ function EdgeIcon({ edge }) {
   )
 }
 
-export default function VsPage({ params }) {
-  const cmp = getComparison(params.slug)
+export default async function VsPage({ params }) {
+  const { slug } = await params
+  const cmp = getComparison(slug)
   if (!cmp) notFound()
 
   const otherComparisons = comparisons.filter((c) => c.slug !== cmp.slug)
