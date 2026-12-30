@@ -59,13 +59,13 @@ export default function Hero() {
         </div>
 
         <h1 className="font-display text-[clamp(2.4rem,7vw,4.75rem)] text-white leading-[1] tracking-tight mb-4 md:mb-6">
-          <span className="block">UNCHARTED</span>
-          <span className="block text-amber-grad">TERRITORY</span>
+          <span className="block">UNCHARTED</span>{" "}
+          <span className="block text-amber-grad">TERRITORY</span>{" "}
           <span
             className="block text-[clamp(0.75rem,1.8vw,1rem)] font-medium text-white/55 tracking-[0.35em] uppercase mt-3"
             style={{ fontFamily: 'var(--font-dm-sans)', letterSpacing: '0.35em' }}
           >
-            Trading Community: An Independent Guide
+            live trading room is no longer listed on Whop
           </span>
         </h1>
 
